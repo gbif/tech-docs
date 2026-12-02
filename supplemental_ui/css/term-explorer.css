@@ -1,5 +1,7 @@
 /* Term recommendation explorer — see js/term-explorer.js */
 .term-explorer {
+  container-name: te-root;
+  container-type: inline-size;
   --te-border: #e1e1e1;
   --te-muted: #5d5d5d;
   --te-soft: #fafafa;
@@ -38,21 +40,52 @@
 .term-explorer .te-warnings summary { font-weight: 600; }
 .term-explorer .te-warnings ul { margin: 0.5rem 0 0; }
 
-/* ---- controls ---- */
+/* TDWG details diagnostics (not shown in production) */
+.term-explorer .te-diag {
+  background: var(--te-soft);
+  border: 1px solid var(--te-border);
+  border-radius: var(--te-radius);
+  font-size: 0.9em;
+  margin-bottom: 1rem;
+  padding: 0.5rem 1rem;
+}
+
+.term-explorer .te-diag summary { font-weight: 600; }
+.term-explorer .te-diag ul { margin: 0.5rem 0 0; }
+.term-explorer .te-diag-problem { background: #fff8e1; border-color: #ffe08a; }
+
+/* ---- controls: one band, split into groups like the sketch ---- */
 .term-explorer .te-controls {
+  align-items: start;
   background: var(--te-soft);
   border: 1px solid var(--te-border);
   border-radius: var(--te-radius);
   display: grid;
-  gap: 1rem 1.5rem;
-  grid-template-columns: 1fr 1fr;
-  padding: 1rem 1.25rem;
+  gap: 1rem 0;
+  grid-template-areas: 'level guides choices format' 'search search search search';
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  padding: 1rem 0;
 }
 
-.term-explorer .te-field { border: 0; margin: 0; min-width: 0; padding: 0; }
-.term-explorer .te-field-guides { grid-column: 1 / -1; }
+.term-explorer .te-field-level { grid-area: level; }
+.term-explorer .te-field-guides { grid-area: guides; }
+.term-explorer .te-field-choices { grid-area: choices; }
+.term-explorer .te-field-format { grid-area: format; }
+.term-explorer .te-field-search { grid-area: search; }
 
-.term-explorer legend,
+.term-explorer .te-field { min-width: 0; padding: 0 1.25rem; }
+.term-explorer .te-field + .te-field { border-left: 1px solid var(--te-border); }
+
+.term-explorer .te-controls .te-field-search {
+  border-left: 0;
+  border-top: 1px solid var(--te-border);
+  grid-column: 1 / -1;
+  padding-top: 1rem;
+}
+
+.term-explorer .te-field-search input[type='search'] { max-width: 28rem; }
+
+.term-explorer .te-legend,
 .term-explorer .te-label {
   display: block;
   font-weight: 600;
@@ -60,25 +93,34 @@
   padding: 0;
 }
 
+.term-explorer .te-hint { color: var(--te-muted); font-size: 0.85em; margin: 0.4rem 0 0; max-width: 16rem; }
+.term-explorer .te-hint:empty { display: none; }
+
+/* guides: toggle chips; a selected guide shows a ×, an unselected one a + */
 .term-explorer .te-guides { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 
 .term-explorer .te-guide {
   align-items: center;
   background: #fff;
   border: 1px solid var(--te-border);
-  border-left: 4px solid var(--te-c);
-  border-radius: var(--te-radius);
+  border-radius: 999px;
+  color: var(--te-muted);
   cursor: pointer;
   display: inline-flex;
   gap: 0.5rem;
-  padding: 0.45rem 0.75rem;
+  padding: 0.3rem 0.8rem;
+  position: relative;
   transition: border-color 0.15s, background 0.15s;
 }
 
 .term-explorer .te-guide:hover { border-color: var(--te-c); }
-.term-explorer .te-guide:has(input:checked) { background: var(--te-cs); border-color: var(--te-c); }
-.term-explorer .te-guide input { accent-color: var(--te-c); margin: 0; }
-.term-explorer .te-guide-actions { margin-top: 0.4rem; }
+.term-explorer .te-guide:has(input:checked) { background: var(--te-cs); border-color: var(--te-c); color: #222; }
+.term-explorer .te-guide:has(input:focus-visible) { outline: 2px solid var(--te-link); outline-offset: 2px; }
+.term-explorer .te-guide input { opacity: 0; pointer-events: none; position: absolute; }
+.term-explorer .te-guide-mark { font-size: 1.15em; line-height: 1; }
+.term-explorer .te-guide-mark::before { content: '+'; }
+.term-explorer .te-guide:has(input:checked) .te-guide-mark::before { content: '\00d7'; }
+.term-explorer .te-guide-actions { margin-top: 0.5rem; }
 
 .term-explorer .te-link {
   background: none;
@@ -118,38 +160,11 @@
 .term-explorer .te-segmented input:checked + span { background: var(--te-accent); color: #fff; }
 .term-explorer .te-segmented input:focus-visible + span { outline: 2px solid var(--te-link); outline-offset: -2px; }
 
-/* switch */
-.term-explorer .te-switch { align-items: flex-start; cursor: pointer; display: flex; gap: 0.6rem; }
-.term-explorer .te-switch small { color: var(--te-muted); display: block; font-size: 0.85em; }
-.term-explorer .te-switch-input { opacity: 0; position: absolute; }
-
-.term-explorer .te-switch-track {
-  background: #c1c1c1;
-  border-radius: 999px;
-  flex: none;
-  height: 1.3rem;
-  margin-top: 0.1rem;
-  position: relative;
-  transition: background 0.15s;
-  width: 2.3rem;
-}
-
-.term-explorer .te-switch-track::after {
-  background: #fff;
-  border-radius: 50%;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
-  content: '';
-  height: 1rem;
-  left: 0.15rem;
-  position: absolute;
-  top: 0.15rem;
-  transition: transform 0.15s;
-  width: 1rem;
-}
-
-.term-explorer .te-switch-input:checked + .te-switch-track { background: var(--te-accent); }
-.term-explorer .te-switch-input:checked + .te-switch-track::after { transform: translateX(1rem); }
-.term-explorer .te-switch-input:focus-visible + .te-switch-track { outline: 2px solid var(--te-link); outline-offset: 2px; }
+/* levels are stacked, and each one includes the stronger levels above it */
+.term-explorer .te-stacked { flex-direction: column; flex-wrap: nowrap; }
+.term-explorer .te-stacked span { border-bottom: 1px solid var(--te-border); border-right: 0; }
+.term-explorer .te-stacked label:last-child span { border-bottom: 0; }
+.term-explorer .te-levels label:has(~ label input:checked) span { background: var(--te-accent-soft); color: #2f6b26; }
 
 .term-explorer input[type='search'] {
   border: 1px solid #c1c1c1;
@@ -173,7 +188,82 @@
 
 .term-explorer .te-summary { color: var(--te-muted); margin: 0; }
 .term-explorer .te-summary .te-link { font-size: 1em; padding: 0; }
-.term-explorer .te-actions { display: flex; gap: 0.5rem; }
+.term-explorer .te-actions { align-items: flex-start; display: flex; gap: 0.5rem; position: relative; }
+
+.term-explorer .te-ipt { color: var(--te-muted); font-size: 0.9em; margin: 0.25rem 0 0; text-align: right; }
+
+/* Save: a button that opens a small menu */
+.term-explorer .te-save-button {
+  align-items: center;
+  cursor: pointer;
+  display: inline-flex;
+  gap: 0.5rem;
+  list-style: none;
+  user-select: none;
+}
+
+.term-explorer .te-save-button::-webkit-details-marker { display: none; }
+.term-explorer .te-save[open] .te-save-button { border-color: var(--te-accent); color: var(--te-accent); }
+.term-explorer .te-save-button:focus-visible { outline: 2px solid var(--te-link); outline-offset: 2px; }
+
+.term-explorer .te-save-arrow {
+  background-color: currentColor;
+  height: 1rem;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v12m0 0-5-5m5 5 5-5M4 20h16'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v12m0 0-5-5m5 5 5-5M4 20h16'/%3E%3C/svg%3E") center / contain no-repeat;
+  width: 1rem;
+}
+
+.term-explorer .te-menu {
+  background: #fff;
+  border: 1px solid var(--te-border);
+  border-radius: var(--te-radius);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+  padding: 0.3rem;
+  position: absolute;
+  right: 0;
+  top: calc(100% + 0.3rem);
+  width: min(21rem, 92vw);
+  z-index: 20;
+}
+
+.term-explorer .te-menu-item {
+  background: none;
+  border: 0;
+  border-radius: 4px;
+  color: #222;
+  cursor: pointer;
+  display: block;
+  font: inherit;
+  padding: 0.5rem 0.7rem;
+  text-align: left;
+  width: 100%;
+}
+
+.term-explorer .te-menu-item:hover:not(:disabled),
+.term-explorer .te-menu-item:focus-visible { background: var(--te-accent-soft); }
+.term-explorer .te-menu-item:focus-visible { outline: 2px solid var(--te-link); outline-offset: -2px; }
+.term-explorer .te-menu-item:disabled { color: var(--te-muted); cursor: not-allowed; }
+.term-explorer .te-menu-hint { color: var(--te-muted); display: block; font-size: 0.82em; font-weight: 400; margin-top: 0.1rem; }
+.term-explorer .te-menu-option {
+  align-items: flex-start;
+  border-top: 1px solid var(--te-border);
+  cursor: pointer;
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 0.3rem;
+  padding: 0.6rem 0.7rem 0.4rem;
+}
+
+.term-explorer .te-menu-option[hidden] { display: none; }
+.term-explorer .te-menu-option input { flex: none; margin-top: 0.25rem; }
+.term-explorer .te-menu-option:focus-within { outline: 2px solid var(--te-link); outline-offset: -2px; }
+
+.term-explorer .te-save-status { color: #2f6b26; font-size: 0.9em; margin: 0.4rem 0 0; text-align: right; }
+.term-explorer .te-save-status:empty { display: none; }
+
+.term-explorer .te-menu-note { color: var(--te-muted); font-size: 0.82em; margin: 0.3rem 0.7rem 0.4rem; }
+.term-explorer .te-menu-note:empty { display: none; }
 
 .term-explorer .te-button {
   background: #fff;
@@ -185,22 +275,73 @@
 
 .term-explorer .te-button:hover { border-color: var(--te-accent); color: var(--te-accent); }
 
-.term-explorer .te-element { margin-top: 1.5rem; }
+/* ---- results: one card per table ---- */
+.term-explorer .te-results { container-type: inline-size; }
 
-.term-explorer .te-element h3 {
-  border-bottom: 2px solid var(--te-accent);
-  font-size: 1.2rem;
-  margin: 0 0 0.6rem;
-  padding-bottom: 0.3rem;
+.term-explorer .te-note {
+  background: #fff8e1;
+  border: 1px solid #ffe08a;
+  border-radius: var(--te-radius);
+  margin: 0 0 1rem;
+  padding: 0.5rem 1rem;
 }
+
+.term-explorer .te-tables { display: grid; gap: 1.5rem; margin-top: 1.25rem; }
+.term-explorer .te-tables + .te-tables { margin-top: 1.5rem; }
+.term-explorer .te-col { align-content: start; display: grid; gap: 1.5rem; min-width: 0; }
+
+@container (min-width: 62rem) {
+  .term-explorer .te-tables.te-two-col {
+    align-items: start;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+.term-explorer .te-card {
+  background: #fff;
+  border: 1px solid var(--te-border);
+  border-radius: var(--te-radius);
+  container-name: te-card;
+  container-type: inline-size;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.term-explorer .te-card-head {
+  align-items: center;
+  background: var(--te-soft);
+  border-bottom: 2px solid var(--te-accent);
+  display: flex;
+  gap: 0.6rem;
+  padding: 0.55rem 0.9rem;
+}
+
+.term-explorer .te-card-head h3 { border: 0; font-size: 1.2rem; margin: 0; padding: 0; }
+
+/* the circled number next to the table name */
+.term-explorer .te-count {
+  border: 1.5px solid var(--te-accent);
+  border-radius: 999px;
+  color: #2f6b26;
+  font-size: 0.85em;
+  font-weight: 600;
+  line-height: 1.4;
+  min-width: 1.9rem;
+  padding: 0 0.5rem;
+  text-align: center;
+}
+
+.term-explorer .te-card-kind { color: var(--te-muted); font-size: 0.9em; text-transform: capitalize; }
+.term-explorer .te-card-note { color: var(--te-muted); font-size: 0.9em; margin: 0; padding: 0.6rem 0.9rem 0; }
 
 .term-explorer .te-table-wrap { overflow-x: auto; }
 
-.term-explorer table.te-table {
-  border: 1px solid var(--te-border);
-  margin: 0;
-  width: 100%;
-}
+.term-explorer table.te-table { border: 0; margin: 0; width: 100%; }
+.term-explorer table.te-fields { table-layout: fixed; }
+.term-explorer .te-fields th,
+.term-explorer .te-fields td { box-sizing: border-box; }
+.term-explorer .te-fields thead th:nth-child(1) { width: 42%; }
+.term-explorer .te-fields thead th:nth-child(2) { width: 7rem; }
 
 .term-explorer .te-table th,
 .term-explorer .te-table td {
@@ -210,11 +351,15 @@
   vertical-align: top;
 }
 
-.term-explorer .te-table th { background: var(--te-soft); font-weight: 600; }
-.term-explorer .te-table th:first-child { width: 45%; }
-.term-explorer .te-table tr:last-child td { border-bottom: 0; }
+.term-explorer .te-table thead th { background: #fff; font-weight: 600; }
+.term-explorer .te-table thead th abbr { cursor: help; text-decoration: none; }
+.term-explorer .te-table tbody:last-child tr:last-child > * { border-bottom: 0; }
 
-.term-explorer .te-term-cell { align-items: baseline; display: inline-flex; flex-wrap: wrap; gap: 0.4rem; }
+.term-explorer .te-field-cell { align-items: baseline; display: flex; gap: 0.45rem; }
+.term-explorer .te-field-cell .te-term-cell { flex: 1; min-width: 0; }
+.term-explorer .te-level-cell { white-space: nowrap; }
+.term-explorer .te-table thead th:nth-child(2) { white-space: nowrap; }
+.term-explorer .te-term-cell { align-items: baseline; display: inline-flex; flex-wrap: wrap; gap: 0.4rem; overflow-wrap: anywhere; }
 
 .term-explorer a.te-term {
   color: var(--te-link);
@@ -222,7 +367,54 @@
   font-size: 0.92em;
 }
 
+.term-explorer .te-fieldname {
+  color: var(--te-muted);
+  font-family: SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace;
+  font-size: 0.85em;
+}
+
+.term-explorer .te-fieldname::before { content: '\2192\00a0'; } /* → */
+
 .term-explorer .te-why { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.term-explorer .te-why .te-chip { font-size: 0.78em; line-height: 1.45; padding: 0 0.45rem; }
+
+/* Narrow cards keep all three columns, just tighter. Below a minimum width the table scrolls sideways
+   inside its card instead of being crushed. */
+.term-explorer .te-fields { min-width: 26rem; }
+.term-explorer .te-why .te-chip { border-radius: 0.9rem; }
+
+@container te-card (max-width: 36rem) {
+  .term-explorer .te-fields th,
+  .term-explorer .te-fields td { padding-left: 0.5rem; padding-right: 0.5rem; }
+  .term-explorer .te-fields .te-detail td { padding-left: 2rem; }
+}
+
+/* the (i) that opens a term's definition */
+.term-explorer .te-info,
+.term-explorer .te-info-spacer { flex: none; height: 1.3rem; width: 1.3rem; }
+
+.term-explorer .te-info {
+  align-self: center;
+  background: #fff;
+  border: 1.5px solid var(--te-link);
+  border-radius: 50%;
+  color: var(--te-link);
+  cursor: pointer;
+  font: italic 700 0.8rem/1 Georgia, 'Times New Roman', serif;
+  padding: 0;
+}
+
+.term-explorer .te-info:hover { background: #e6eff9; }
+.term-explorer .te-info[aria-expanded='true'] { background: var(--te-link); color: #fff; }
+.term-explorer .te-info:focus-visible { outline: 2px solid var(--te-link); outline-offset: 2px; }
+
+.term-explorer .te-detail[hidden] { display: none; }
+.term-explorer .te-table .te-detail td { background: var(--te-soft); padding: 0.6rem 0.9rem 0.8rem 2.45rem; }
+.term-explorer .te-detail-def { margin: 0 0 0.5rem; }
+.term-explorer .te-detail-list { display: grid; gap: 0.25rem 0.9rem; grid-template-columns: max-content minmax(0, 1fr); margin: 0; }
+.term-explorer .te-detail-list dt { color: var(--te-muted); font-weight: 600; }
+.term-explorer .te-detail-list dd { margin: 0; overflow-wrap: anywhere; }
+.term-explorer .te-detail code { font-size: 0.9em; }
 
 /* chips and tags */
 .term-explorer .te-chip,
@@ -237,7 +429,6 @@
 }
 
 .term-explorer .te-chip { background: var(--te-cs); border: 1px solid var(--te-c); color: #222; white-space: normal; }
-.term-explorer .te-chip-level { color: var(--te-muted); margin-left: 0.35rem; }
 .term-explorer .te-level { background: #eee; color: #333; }
 .term-explorer .te-level-required { background: var(--te-accent); color: #fff; }
 .term-explorer .te-level-recommended { background: var(--te-accent-soft); color: #2f6b26; }
@@ -252,48 +443,40 @@
 .term-explorer .te-g4 { --te-c: #0e7c7b; --te-cs: #e3f3f3; }
 .term-explorer .te-g5 { --te-c: #c2185b; --te-cs: #fbe7ef; }
 
-/* alternatives view */
-.term-explorer .te-rule { margin-bottom: 1rem; }
-
-.term-explorer .te-rule-head {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin-bottom: 0.5rem;
-}
-
-.term-explorer .te-rule-guides { display: inline-flex; flex-wrap: wrap; gap: 0.3rem; }
-.term-explorer .te-rule-hint { color: var(--te-muted); }
-
-.term-explorer .te-options {
-  display: grid;
-  gap: 0.75rem;
-  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
-}
-
-.term-explorer .te-option {
-  background: #fff;
-  border: 1px solid var(--te-border);
-  border-radius: var(--te-radius);
-  padding: 0.6rem 0.8rem;
-}
-
-.term-explorer .te-option:first-child { border-color: var(--te-accent); }
-.term-explorer .te-option-title { font-weight: 600; margin-bottom: 0.35rem; }
-.term-explorer .te-option ul { list-style: none; margin: 0; padding: 0; }
-.term-explorer .te-option li { padding: 0.15rem 0; }
-
 .term-explorer .te-source { color: var(--te-muted); font-size: 0.85em; margin-top: 1.5rem; }
 
-@media screen and (max-width: 768px) {
-  .term-explorer .te-controls { grid-template-columns: 1fr; padding: 0.75rem; }
-  .term-explorer .te-table th:first-child { width: auto; }
+/* medium column: levels, choices and format side by side, the guides get a full row */
+@container te-root (max-width: 64rem) {
+  .term-explorer .te-controls {
+    grid-template-areas: 'level choices format' 'guides guides guides' 'search search search';
+    grid-template-columns: auto auto minmax(0, 1fr);
+  }
+
+  .term-explorer .te-controls .te-field-guides { border-left: 0; border-top: 1px solid var(--te-border); padding-top: 1rem; }
+}
+
+/* narrow column: everything stacks, with horizontal dividers */
+@container te-root (max-width: 36rem) {
+  .term-explorer .te-actions { width: 100%; }
+  .term-explorer .te-menu { left: 0; right: 0; width: auto; }
+  .term-explorer .te-ipt { text-align: left; }
+  .term-explorer .te-save-status { text-align: left; }
+
+  .term-explorer .te-controls {
+    grid-template-areas: 'level' 'choices' 'format' 'guides' 'search';
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .term-explorer .te-controls .te-field-choices,
+  .term-explorer .te-controls .te-field-format { border-left: 0; border-top: 1px solid var(--te-border); padding-top: 1rem; }
 }
 
 @media print {
   .term-explorer .te-controls,
   .term-explorer .te-actions,
   .term-explorer .te-summary .te-link,
+  .term-explorer .te-diag,
+  .term-explorer .te-ipt,
+  .term-explorer .te-save-status,
   .term-explorer .te-warnings { display: none; }
 }
