@@ -231,10 +231,10 @@ SELECT
     decimalLatitude,
     decimalLongitude,
     COALESCE(coordinateUncertaintyInMeters, 1000) <2>
-  )
+  ) AS eeaCellCode
 FROM occurrence
-WHERE country = 'PL'
-GROUP BY kingdom, scientificName;
+WHERE countryCode = 'PL'
+GROUP BY kingdom, scientificName, eeaCellCode;
 ----
 <1> Selection of grid size
 <2> Default to randomization within a 1000m radius if the occurrence does not have a published coordinate uncertainty.
@@ -303,10 +303,10 @@ SELECT
     decimalLatitude,
     decimalLongitude,
     COALESCE(coordinateUncertaintyInMeters, 1000) <2>
-  )
+  ) AS euroStatCode
 FROM occurrence
-WHERE country = 'PL'
-GROUP BY kingdom, scientificName;
+WHERE countryCode = 'PL'
+GROUP BY kingdom, scientificName, euroStatCode;
 ----
 <1> Selection of grid size
 <2> Default to randomization within a 1000m radius if the occurrence does not have a published coordinate uncertainty.
@@ -377,10 +377,10 @@ SELECT
     decimalLatitude,
     decimalLongitude,
     COALESCE(coordinateUncertaintyInMeters, 1000) <2>
-  )
+  ) AS eqdgCode
 FROM occurrence
-WHERE country = 'ZA'
-GROUP BY kingdom, scientificName;
+WHERE countryCode = 'ZA'
+GROUP BY kingdom, scientificName, eqdgCode;
 ----
 <1> Selection of grid level
 <2> Default to randomization within a 1000m radius if the occurrence does not have a published coordinate uncertainty.
@@ -456,10 +456,10 @@ SELECT
     decimalLatitude,
     decimalLongitude,
     COALESCE(coordinateUncertaintyInMeters, 1000) <2>
-  )
+  ) AS dmsgCode
 FROM occurrence
-WHERE country = 'ZA'
-GROUP BY kingdom, scientificName;
+WHERE countryCode = 'ZA'
+GROUP BY kingdom, scientificName, dmsgCode;
 ----
 <1> Selection of grid resolution
 <2> Default to randomization within a 1000m radius if the occurrence does not have a published coordinate uncertainty.
@@ -526,10 +526,10 @@ SELECT
     decimalLatitude,
     decimalLongitude,
     COALESCE(coordinateUncertaintyInMeters, 1000) <2>
-  )
+  ) AS isea3hCode
 FROM occurrence
 WHERE continent = 'AFRICA'
-GROUP BY kingdom, scientificName;
+GROUP BY kingdom, scientificName, isea3hCode;
 ----
 <1> Selection of grid level
 <2> Default to randomization within a 1000m radius if the occurrence does not have a published coordinate uncertainty.
@@ -607,10 +607,10 @@ SELECT
     decimalLatitude,
     decimalLongitude,
     COALESCE(coordinateUncertaintyInMeters, 1000) <2>
-  )
+  ) AS mgrsCode
 FROM occurrence
-WHERE country = 'CG'
-GROUP BY kingdom, scientificName;
+WHERE countryCode = 'CG'
+GROUP BY kingdom, scientificName, mgrsCode;
 ----
 <1> Selection of grid size
 <2> Default to randomization within a 1000m radius if the occurrence does not have a published coordinate uncertainty.
