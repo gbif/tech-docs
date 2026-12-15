@@ -1,0 +1,10 @@
+table,IRI,status
+event,http://rs.tdwg.org/dwc/terms/eventID,required for GBIF-managed programmes
+event,http://purl.org/dc/elements/1.1/type,required
+event,http://rs.tdwg.org/dwc/terms/eventDate,required for GBIF-managed programmes
+event,http://rs.tdwg.org/dwc/terms/samplingProtocol,required for GBIF-managed programmes
+event,http://rs.tdwg.org/dwc/terms/sampleSizeValue,required for GBIF-managed programmes
+event,http://rs.tdwg.org/dwc/terms/sampleSizeUnit,required for GBIF-managed programmes
+occurrence,http://rs.tdwg.org/dwc/terms/occurrenceID,required
+occurrence,http://rs.tdwg.org/dwc/terms/basisOfRecord,required for GBIF-managed programmes
+occurrence,http://rs.tdwg.org/dwc/terms/scientificName,required for GBIF-managed programmes
