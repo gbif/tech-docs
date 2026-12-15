@@ -188,7 +188,24 @@
 
 .term-explorer .te-summary { color: var(--te-muted); margin: 0; }
 .term-explorer .te-summary .te-link { font-size: 1em; padding: 0; }
-.term-explorer .te-actions { align-items: flex-start; display: flex; gap: 0.5rem; position: relative; }
+.term-explorer .te-actions { align-items: center; display: flex; gap: 0.5rem; position: relative; }
+
+/* The theme gives `.doc details` a top/left margin and `.doc details > summary` a taller
+   line-height and a bottom margin; undo that so Save lines up with Copy. */
+.term-explorer .te-save { margin: 0; }
+.term-explorer details.te-diag,
+.term-explorer details.te-warnings { margin-left: 0; }
+
+.term-explorer .te-actions .te-button {
+  align-items: center;
+  box-sizing: border-box;
+  display: inline-flex;
+  font: inherit;
+  height: 2.2rem;
+  line-height: 1.2;
+  margin: 0;
+  padding: 0 0.8rem;
+}
 
 .term-explorer .te-ipt { color: var(--te-muted); font-size: 0.9em; margin: 0.25rem 0 0; text-align: right; }
 
@@ -203,6 +220,7 @@
 }
 
 .term-explorer .te-save-button::-webkit-details-marker { display: none; }
+.term-explorer .te-save-button::before { content: none; } /* theme's ▶ disclosure marker */
 .term-explorer .te-save[open] .te-save-button { border-color: var(--te-accent); color: var(--te-accent); }
 .term-explorer .te-save-button:focus-visible { outline: 2px solid var(--te-link); outline-offset: 2px; }
 
@@ -429,6 +447,8 @@
 }
 
 .term-explorer .te-chip { background: var(--te-cs); border: 1px solid var(--te-c); color: #222; white-space: normal; }
+/* GBIF's own requirement (gbif-required.csv), not a guide */
+.term-explorer .te-chip-gbif { --te-c: #4e9f41; --te-cs: #4e9f41; color: #fff; font-weight: 600; }
 .term-explorer .te-level { background: #eee; color: #333; }
 .term-explorer .te-level-required { background: var(--te-accent); color: #fff; }
 .term-explorer .te-level-recommended { background: var(--te-accent-soft); color: #2f6b26; }
