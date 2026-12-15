@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: gbif-tech-docs\n"
-"POT-Creation-Date: 2026-11-09 14:14+0000\n"
-"PO-Revision-Date: 2026-11-09 14:31\n"
+"POT-Creation-Date: 2026-12-15 13:16+0000\n"
+"PO-Revision-Date: 2026-12-15 14:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
@@ -564,7 +564,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/data-use/modules/ROOT/pages/api-sql-downloads.adoc:341
-msgid "Newlines, if used, should be replaced with either spaces ` ` or `\\n`"
+msgid "Newlines, if used, should be replaced with either spaces or `\\n`"
 msgstr ""
 
 #. type: delimited block -
