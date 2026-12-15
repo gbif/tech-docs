@@ -186,9 +186,10 @@
   margin: 1.25rem 0 0.5rem;
 }
 
-.term-explorer .te-summary { color: var(--te-muted); margin: 0; }
+/* A long summary wraps its text instead of pushing the buttons onto the next line. */
+.term-explorer .te-summary { color: var(--te-muted); flex: 1 1 18rem; margin: 0; }
 .term-explorer .te-summary .te-link { font-size: 1em; padding: 0; }
-.term-explorer .te-actions { align-items: center; display: flex; gap: 0.5rem; position: relative; }
+.term-explorer .te-actions { align-items: center; display: flex; flex: none; gap: 0.5rem; margin-left: auto; position: relative; }
 
 /* The theme gives `.doc details` a top/left margin and `.doc details > summary` a taller
    line-height and a bottom margin; undo that so Save lines up with Copy. */

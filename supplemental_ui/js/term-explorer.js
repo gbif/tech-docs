@@ -633,7 +633,7 @@
    * Sorts the entries into the tables of the chosen format: Event, Occurrence
    * and Humboldt for a Darwin Core Archive; the event, survey, protocol, …
    * tables of a Darwin Core Data Package. A term that lives in several tables
-   * is listed in each of them; one that lives in none goes to `unplaced`. If
+   * is listed in each of them (in an archive, Event wins over Occurrence); one that lives in none goes to `unplaced`. If
    * the term details (term-info.json) are missing or incomplete, everything goes into a single
    * list.
    */
@@ -670,6 +670,9 @@
         if (only[p.table] && e.term.iri.indexOf(only[p.table]) !== 0) return
         if (!chosen[p.table] || (p.field === local && chosen[p.table].field !== local)) chosen[p.table] = p
       })
+      // GBIF's Occurrence definition repeats the Event terms (date, location, protocol...).
+      // In an archive with an Event core they belong in the Event table only.
+      if (format === 'dwc-a' && chosen.event) delete chosen.occurrence
       var ids = Object.keys(chosen)
       if (!ids.length) unplaced.push(e)
       ids.forEach(function (id) {
