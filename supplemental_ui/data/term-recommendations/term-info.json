@@ -1,0 +1,2809 @@
+{
+ "generated": "2026-12-02",
+ "sources": {
+  "event": "https://rs.gbif.org/core/dwc_event_2025-07-10.xml",
+  "occurrence": "https://rs.gbif.org/core/dwc_occurrence_2025-07-10.xml",
+  "humboldt": "https://rs.gbif.org/extension/eco/humboldt_2025-07-10.xml",
+  "dwc-dp": "https://raw.githubusercontent.com/tdwg/dwc/master/build/dwc-dp/",
+  "term_versions": "https://raw.githubusercontent.com/tdwg/dwc/master/vocabulary/term_versions.csv"
+ },
+ "dwca": {
+  "tables": [
+   {
+    "id": "event",
+    "label": "Event",
+    "kind": "core",
+    "rowType": "http://rs.tdwg.org/dwc/terms/Event",
+    "url": "https://rs.gbif.org/core/dwc_event_2025-07-10.xml",
+    "count": 97
+   },
+   {
+    "id": "occurrence",
+    "label": "Occurrence",
+    "kind": "core",
+    "rowType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+    "url": "https://rs.gbif.org/core/dwc_occurrence_2025-07-10.xml",
+    "count": 198
+   },
+   {
+    "id": "humboldt",
+    "label": "Humboldt",
+    "kind": "extension",
+    "rowType": "http://rs.tdwg.org/eco/terms/Event",
+    "url": "https://rs.gbif.org/extension/eco/humboldt_2025-07-10.xml",
+    "count": 57
+   }
+  ],
+  "placements": {
+   "http://purl.org/dc/elements/1.1/type": [
+    {
+     "table": "event",
+     "field": "type",
+     "required": false,
+     "group": "Record-level"
+    },
+    {
+     "table": "occurrence",
+     "field": "type",
+     "required": false,
+     "group": "Record-level"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/eventID": [
+    {
+     "table": "event",
+     "field": "eventID",
+     "required": false,
+     "group": "Event"
+    },
+    {
+     "table": "occurrence",
+     "field": "eventID",
+     "required": false,
+     "group": "Event"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/eventDate": [
+    {
+     "table": "event",
+     "field": "eventDate",
+     "required": false,
+     "group": "Event"
+    },
+    {
+     "table": "occurrence",
+     "field": "eventDate",
+     "required": false,
+     "group": "Event"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/eventTime": [
+    {
+     "table": "event",
+     "field": "eventTime",
+     "required": false,
+     "group": "Event"
+    },
+    {
+     "table": "occurrence",
+     "field": "eventTime",
+     "required": false,
+     "group": "Event"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/year": [
+    {
+     "table": "event",
+     "field": "year",
+     "required": false,
+     "group": "Event"
+    },
+    {
+     "table": "occurrence",
+     "field": "year",
+     "required": false,
+     "group": "Event"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/month": [
+    {
+     "table": "event",
+     "field": "month",
+     "required": false,
+     "group": "Event"
+    },
+    {
+     "table": "occurrence",
+     "field": "month",
+     "required": false,
+     "group": "Event"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/day": [
+    {
+     "table": "event",
+     "field": "day",
+     "required": false,
+     "group": "Event"
+    },
+    {
+     "table": "occurrence",
+     "field": "day",
+     "required": false,
+     "group": "Event"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/verbatimEventDate": [
+    {
+     "table": "event",
+     "field": "verbatimEventDate",
+     "required": false,
+     "group": "Event"
+    },
+    {
+     "table": "occurrence",
+     "field": "verbatimEventDate",
+     "required": false,
+     "group": "Event"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/samplingProtocol": [
+    {
+     "table": "event",
+     "field": "samplingProtocol",
+     "required": false,
+     "group": "Event"
+    },
+    {
+     "table": "occurrence",
+     "field": "samplingProtocol",
+     "required": false,
+     "group": "Event"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/sampleSizeValue": [
+    {
+     "table": "event",
+     "field": "sampleSizeValue",
+     "required": false,
+     "group": "Event"
+    },
+    {
+     "table": "occurrence",
+     "field": "sampleSizeValue",
+     "required": false,
+     "group": "Event"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/sampleSizeUnit": [
+    {
+     "table": "event",
+     "field": "sampleSizeUnit",
+     "required": false,
+     "group": "Event"
+    },
+    {
+     "table": "occurrence",
+     "field": "sampleSizeUnit",
+     "required": false,
+     "group": "Event"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/samplingEffort": [
+    {
+     "table": "event",
+     "field": "samplingEffort",
+     "required": false,
+     "group": "Event"
+    },
+    {
+     "table": "occurrence",
+     "field": "samplingEffort",
+     "required": false,
+     "group": "Event"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/locationID": [
+    {
+     "table": "event",
+     "field": "locationID",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "locationID",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/higherGeographyID": [
+    {
+     "table": "event",
+     "field": "higherGeographyID",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "higherGeographyID",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/higherGeography": [
+    {
+     "table": "event",
+     "field": "higherGeography",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "higherGeography",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/continent": [
+    {
+     "table": "event",
+     "field": "continent",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "continent",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/waterBody": [
+    {
+     "table": "event",
+     "field": "waterBody",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "waterBody",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/islandGroup": [
+    {
+     "table": "event",
+     "field": "islandGroup",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "islandGroup",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/island": [
+    {
+     "table": "event",
+     "field": "island",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "island",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/country": [
+    {
+     "table": "event",
+     "field": "country",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "country",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/countryCode": [
+    {
+     "table": "event",
+     "field": "countryCode",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "countryCode",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/stateProvince": [
+    {
+     "table": "event",
+     "field": "stateProvince",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "stateProvince",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/county": [
+    {
+     "table": "event",
+     "field": "county",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "county",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/municipality": [
+    {
+     "table": "event",
+     "field": "municipality",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "municipality",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/locality": [
+    {
+     "table": "event",
+     "field": "locality",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "locality",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/verbatimLocality": [
+    {
+     "table": "event",
+     "field": "verbatimLocality",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "verbatimLocality",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/minimumElevationInMeters": [
+    {
+     "table": "event",
+     "field": "minimumElevationInMeters",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "minimumElevationInMeters",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/maximumElevationInMeters": [
+    {
+     "table": "event",
+     "field": "maximumElevationInMeters",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "maximumElevationInMeters",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/verbatimElevation": [
+    {
+     "table": "event",
+     "field": "verbatimElevation",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "verbatimElevation",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/verticalDatum": [
+    {
+     "table": "event",
+     "field": "verticalDatum",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "verticalDatum",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/minimumDepthInMeters": [
+    {
+     "table": "event",
+     "field": "minimumDepthInMeters",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "minimumDepthInMeters",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/maximumDepthInMeters": [
+    {
+     "table": "event",
+     "field": "maximumDepthInMeters",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "maximumDepthInMeters",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/verbatimDepth": [
+    {
+     "table": "event",
+     "field": "verbatimDepth",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "verbatimDepth",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/minimumDistanceAboveSurfaceInMeters": [
+    {
+     "table": "event",
+     "field": "minimumDistanceAboveSurfaceInMeters",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "minimumDistanceAboveSurfaceInMeters",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/maximumDistanceAboveSurfaceInMeters": [
+    {
+     "table": "event",
+     "field": "maximumDistanceAboveSurfaceInMeters",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "maximumDistanceAboveSurfaceInMeters",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/locationAccordingTo": [
+    {
+     "table": "event",
+     "field": "locationAccordingTo",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "locationAccordingTo",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/locationRemarks": [
+    {
+     "table": "event",
+     "field": "locationRemarks",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "locationRemarks",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/decimalLatitude": [
+    {
+     "table": "event",
+     "field": "decimalLatitude",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "decimalLatitude",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/decimalLongitude": [
+    {
+     "table": "event",
+     "field": "decimalLongitude",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "decimalLongitude",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/geodeticDatum": [
+    {
+     "table": "event",
+     "field": "geodeticDatum",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "geodeticDatum",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/coordinateUncertaintyInMeters": [
+    {
+     "table": "event",
+     "field": "coordinateUncertaintyInMeters",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "coordinateUncertaintyInMeters",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/coordinatePrecision": [
+    {
+     "table": "event",
+     "field": "coordinatePrecision",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "coordinatePrecision",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/pointRadiusSpatialFit": [
+    {
+     "table": "event",
+     "field": "pointRadiusSpatialFit",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "pointRadiusSpatialFit",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/verbatimLatitude": [
+    {
+     "table": "event",
+     "field": "verbatimLatitude",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "verbatimLatitude",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/verbatimLongitude": [
+    {
+     "table": "event",
+     "field": "verbatimLongitude",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "verbatimLongitude",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/verbatimCoordinateSystem": [
+    {
+     "table": "event",
+     "field": "verbatimCoordinateSystem",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "verbatimCoordinateSystem",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/verbatimSRS": [
+    {
+     "table": "event",
+     "field": "verbatimSRS",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "verbatimSRS",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/footprintWKT": [
+    {
+     "table": "event",
+     "field": "footprintWKT",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "footprintWKT",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/footprintSRS": [
+    {
+     "table": "event",
+     "field": "footprintSRS",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "footprintSRS",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/footprintSpatialFit": [
+    {
+     "table": "event",
+     "field": "footprintSpatialFit",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "footprintSpatialFit",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/georeferencedBy": [
+    {
+     "table": "event",
+     "field": "georeferencedBy",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "georeferencedBy",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/georeferencedDate": [
+    {
+     "table": "event",
+     "field": "georeferencedDate",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "georeferencedDate",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/georeferenceProtocol": [
+    {
+     "table": "event",
+     "field": "georeferenceProtocol",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "georeferenceProtocol",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/georeferenceSources": [
+    {
+     "table": "event",
+     "field": "georeferenceSources",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "georeferenceSources",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/georeferenceRemarks": [
+    {
+     "table": "event",
+     "field": "georeferenceRemarks",
+     "required": false,
+     "group": "Location"
+    },
+    {
+     "table": "occurrence",
+     "field": "georeferenceRemarks",
+     "required": false,
+     "group": "Location"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/basisOfRecord": [
+    {
+     "table": "occurrence",
+     "field": "basisOfRecord",
+     "required": true,
+     "group": "Record-level"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/occurrenceID": [
+    {
+     "table": "occurrence",
+     "field": "occurrenceID",
+     "required": false,
+     "group": "Occurrence"
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/scientificName": [
+    {
+     "table": "occurrence",
+     "field": "scientificName",
+     "required": false,
+     "group": "Taxon"
+    }
+   ],
+   "http://rs.tdwg.org/eco/terms/eventDurationValue": [
+    {
+     "table": "humboldt",
+     "field": "eventDurationValue",
+     "required": false,
+     "group": "Temporal Scope"
+    }
+   ],
+   "http://rs.tdwg.org/eco/terms/eventDurationUnit": [
+    {
+     "table": "humboldt",
+     "field": "eventDurationUnit",
+     "required": false,
+     "group": "Temporal Scope"
+    }
+   ],
+   "http://rs.tdwg.org/eco/terms/protocolNames": [
+    {
+     "table": "humboldt",
+     "field": "protocolNames",
+     "required": false,
+     "group": "Methodology Description"
+    }
+   ],
+   "http://rs.tdwg.org/eco/terms/protocolDescriptions": [
+    {
+     "table": "humboldt",
+     "field": "protocolDescriptions",
+     "required": false,
+     "group": "Methodology Description"
+    }
+   ],
+   "http://rs.tdwg.org/eco/terms/protocolReferences": [
+    {
+     "table": "humboldt",
+     "field": "protocolReferences",
+     "required": false,
+     "group": "Methodology Description"
+    }
+   ],
+   "http://rs.tdwg.org/eco/terms/samplingPerformedBy": [
+    {
+     "table": "humboldt",
+     "field": "samplingPerformedBy",
+     "required": false,
+     "group": "Sampling Effort"
+    }
+   ],
+   "http://rs.tdwg.org/eco/terms/isSamplingEffortReported": [
+    {
+     "table": "humboldt",
+     "field": "isSamplingEffortReported",
+     "required": false,
+     "group": "Sampling Effort"
+    }
+   ],
+   "http://rs.tdwg.org/eco/terms/samplingEffortProtocol": [
+    {
+     "table": "humboldt",
+     "field": "samplingEffortProtocol",
+     "required": false,
+     "group": "Sampling Effort"
+    }
+   ],
+   "http://rs.tdwg.org/eco/terms/samplingEffortValue": [
+    {
+     "table": "humboldt",
+     "field": "samplingEffortValue",
+     "required": false,
+     "group": "Sampling Effort"
+    }
+   ],
+   "http://rs.tdwg.org/eco/terms/samplingEffortUnit": [
+    {
+     "table": "humboldt",
+     "field": "samplingEffortUnit",
+     "required": false,
+     "group": "Sampling Effort"
+    }
+   ]
+  }
+ },
+ "dwcdp": {
+  "tables": [
+   {
+    "id": "agent-identifier",
+    "label": "Agent Identifier",
+    "description": "An adms:Identifier for a dcterms:Agent."
+   },
+   {
+    "id": "chronometric-age",
+    "label": "Chronometric Age",
+    "description": "An approximation of temporal position (in the sense conveyed by https://www.w3.org/TR/owl-time/#time:TemporalPosition) that is supported via evidence."
+   },
+   {
+    "id": "chronometric-age-assertion",
+    "label": "Chronometric Age Assertion",
+    "description": "A dwc:Assertion made by a dcterms:Agent about a chrono:ChronometricAge."
+   },
+   {
+    "id": "chronometric-age-protocol",
+    "label": "Chronometric Age Protocol",
+    "description": "A dwc:Protocol used for a chrono:ChronometricAge."
+   },
+   {
+    "id": "event",
+    "label": "Event",
+    "description": "An action, process, or set of circumstances occurring at a dcterms:Location during a period of time."
+   },
+   {
+    "id": "event-agent-role",
+    "label": "Event Agent Role",
+    "description": "A role filled by a dcterms:Agent with respect to a dwc:Event."
+   },
+   {
+    "id": "event-assertion",
+    "label": "Event Assertion",
+    "description": "A dwc:Assertion made by a dcterms:Agent about a dwc:Event."
+   },
+   {
+    "id": "event-identifier",
+    "label": "Event Identifier",
+    "description": "An adms:Identifier for a dwc:Event."
+   },
+   {
+    "id": "event-media",
+    "label": "Event Media",
+    "description": "A dwc:Event as content in an ac:Media entity."
+   },
+   {
+    "id": "event-protocol",
+    "label": "Event Protocol",
+    "description": "A dwc:Protocol used for a dwc:Event."
+   },
+   {
+    "id": "event-provenance",
+    "label": "Event Provenance",
+    "description": "A dwc:Provenance for a dwc:Event."
+   },
+   {
+    "id": "event-reference",
+    "label": "Event Reference",
+    "description": "A dcterms:BibliographicResource related to a dwc:Event."
+   },
+   {
+    "id": "event-usage-policy",
+    "label": "Event Usage Policy",
+    "description": "Rights, usage, and attribution statements applicable to a dwc:MaterialEntity."
+   },
+   {
+    "id": "geological-material",
+    "label": "Geological Material",
+    "description": "A dwc:MaterialEntity that is geological in nature."
+   },
+   {
+    "id": "identification",
+    "label": "Identification",
+    "description": "A classification of a resource according to a classification scheme."
+   },
+   {
+    "id": "identification-taxon",
+    "label": "Identification Taxon",
+    "description": "A construct of components and positions of dwc:Taxa in a dwc:Identification."
+   },
+   {
+    "id": "material",
+    "label": "Material",
+    "description": "An entity that can be identified, exist for some period of time, and consist in whole or in part of physical matter while it exists."
+   },
+   {
+    "id": "material-assertion",
+    "label": "Material Assertion",
+    "description": "A dwc:Assertion made by a dcterms:Agent about a dwc:MaterialEntity."
+   },
+   {
+    "id": "material-identifier",
+    "label": "Material Identifier",
+    "description": "An adms:Identifier for a dwc:MaterialEntity."
+   },
+   {
+    "id": "material-protocol",
+    "label": "Material Protocol",
+    "description": "A dwc:Protocol used for a dwc:MaterialEntity."
+   },
+   {
+    "id": "media-assertion",
+    "label": "Media Assertion",
+    "description": "A dwc:Assertion made by a dcterms:Agent about an ac:Media entity."
+   },
+   {
+    "id": "media-identifier",
+    "label": "Media Identifier",
+    "description": "An adms:Identifier for an ac:Media entity."
+   },
+   {
+    "id": "molecular-protocol-assertion",
+    "label": "Molecular Protocol Assertion",
+    "description": "A dwc:Assertion made by a dcterms:Agent about a dwc:MolecularProtocol."
+   },
+   {
+    "id": "nucleotide-analysis",
+    "label": "Nucleotide Analysis",
+    "description": "A link between a dwc:NucleotideSequence and a dwc:Event and a dwc:MaterialEntity from which it was derived, using a specified dwc:Protocol."
+   },
+   {
+    "id": "nucleotide-analysis-assertion",
+    "label": "Nucleotide Analysis Assertion",
+    "description": "A dwc:Assertion made by a dcterms:Agent about a dwc:NucleotideSequence."
+   },
+   {
+    "id": "occurrence",
+    "label": "Occurrence",
+    "description": "A dwc:Event that establishes the state of a dwc:Organism at a particular place and time."
+   },
+   {
+    "id": "occurrence-agent-role",
+    "label": "Occurrence Agent Role",
+    "description": "A role filled by a dcterms:Agent with respect to a dwc:Occurrence."
+   },
+   {
+    "id": "occurrence-assertion",
+    "label": "Occurrence Assertion",
+    "description": "A dwc:Assertion made by a dcterms:Agent about a dwc:Occurrence."
+   },
+   {
+    "id": "occurrence-identifier",
+    "label": "Occurrence Identifier",
+    "description": "An adms:Identifier for a dwc:Occurrence."
+   },
+   {
+    "id": "occurrence-media",
+    "label": "Occurrence Media",
+    "description": "A dwc:Occurrence as content in an ac:Media entity."
+   },
+   {
+    "id": "occurrence-protocol",
+    "label": "Occurrence Protocol",
+    "description": "A dwc:Protocol used for a dwc:Occurrence."
+   },
+   {
+    "id": "occurrence-reference",
+    "label": "Occurrence Reference",
+    "description": "A dcterms:BibliographicResource related to a dwc:Occurrence."
+   },
+   {
+    "id": "organism-assertion",
+    "label": "Organism Assertion",
+    "description": "A dwc:Assertion made by a dcterms:Agent about a dwc:Organism."
+   },
+   {
+    "id": "organism-identifier",
+    "label": "Organism Identifier",
+    "description": "An adms:Identifier for a dwc:Organism."
+   },
+   {
+    "id": "organism-interaction",
+    "label": "Organism Interaction",
+    "description": "An interaction between two dwc:Organisms during a dwc:Event."
+   },
+   {
+    "id": "organism-interaction-assertion",
+    "label": "Organism Interaction Assertion",
+    "description": "A dwc:Assertion made by a dcterms:Agent about a dwc:OrganismInteraction."
+   },
+   {
+    "id": "protocol",
+    "label": "Protocol",
+    "description": "A method used during an action."
+   },
+   {
+    "id": "protocol-reference",
+    "label": "Protocol Reference",
+    "description": "A dcterms:BibliographicResource related to a dwc:Protocol."
+   },
+   {
+    "id": "resource-relationship",
+    "label": "Resource Relationship",
+    "description": "A relationship of one rdfs:Resource (http://www.w3.org/2000/01/rdf-schema#Resource) to another."
+   },
+   {
+    "id": "survey",
+    "label": "Survey",
+    "description": "A dwc:Event intentionally designed to characterize a defined biotic target or domain in such a way that the resulting dwc:Occurrences can be interpreted collectively to support ecological and monitoring inference (such as detectability, abundance, species co-occurence, spatial distribution, or temporal trends), rather than merely documenting individual observations or gathered material."
+   },
+   {
+    "id": "survey-assertion",
+    "label": "Survey Assertion",
+    "description": "A dwc:Assertion made by a dcterms:Agent about an eco:Survey."
+   },
+   {
+    "id": "survey-identifier",
+    "label": "Survey Identifier",
+    "description": "An adms:Identifier for an eco:Survey."
+   },
+   {
+    "id": "survey-protocol",
+    "label": "Survey Protocol",
+    "description": "A dwc:Protocol used for an eco:Survey."
+   }
+  ],
+  "placements": {
+   "http://rs.tdwg.org/dwc/terms/Protocol": [
+    {
+     "table": "protocol",
+     "field": "",
+     "ref": false,
+     "isTable": true,
+     "required": false
+    }
+   ],
+   "http://purl.org/dc/elements/1.1/type": [
+    {
+     "table": "agent-identifier",
+     "field": "identifierType",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "event-identifier",
+     "field": "identifierType",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "material-identifier",
+     "field": "identifierType",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "media-identifier",
+     "field": "identifierType",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "occurrence-identifier",
+     "field": "identifierType",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "organism-identifier",
+     "field": "identifierType",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "resource-relationship",
+     "field": "subjectResourceType",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "resource-relationship",
+     "field": "relatedResourceType",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "survey-identifier",
+     "field": "identifierType",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/eventID": [
+    {
+     "table": "chronometric-age",
+     "field": "event_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "event",
+     "field": "event_pk",
+     "ref": false,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "event",
+     "field": "eventID",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "event-agent-role",
+     "field": "event_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "event-assertion",
+     "field": "event_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "event-identifier",
+     "field": "event_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "event-media",
+     "field": "event_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "event-protocol",
+     "field": "event_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "event-provenance",
+     "field": "event_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "event-reference",
+     "field": "event_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "event-usage-policy",
+     "field": "event_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "material",
+     "field": "collectionEvent_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "material",
+     "field": "derivationEvent_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "material",
+     "field": "derivationEventID",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "nucleotide-analysis",
+     "field": "event_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "occurrence",
+     "field": "event_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "organism-interaction",
+     "field": "event_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "survey",
+     "field": "event_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/protocolID": [
+    {
+     "table": "chronometric-age",
+     "field": "chronometricAgeProtocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "chronometric-age",
+     "field": "chronometricAgeConversionProtocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "chronometric-age-assertion",
+     "field": "assertionProtocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "chronometric-age-protocol",
+     "field": "protocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "event",
+     "field": "eventProtocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "event",
+     "field": "georeferenceProtocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "event-assertion",
+     "field": "assertionProtocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "event-protocol",
+     "field": "protocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "geological-material",
+     "field": "mineralogicalAnalysisProtocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "identification",
+     "field": "identificationProtocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "material-assertion",
+     "field": "assertionProtocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "material-protocol",
+     "field": "protocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "media-assertion",
+     "field": "assertionProtocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "molecular-protocol-assertion",
+     "field": "assertionProtocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "nucleotide-analysis-assertion",
+     "field": "assertionProtocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "occurrence",
+     "field": "occurrenceProtocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "occurrence-assertion",
+     "field": "assertionProtocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "occurrence-protocol",
+     "field": "protocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "organism-assertion",
+     "field": "assertionProtocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "organism-interaction-assertion",
+     "field": "assertionProtocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "protocol",
+     "field": "protocol_pk",
+     "ref": false,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "protocol",
+     "field": "protocolID",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "protocol-reference",
+     "field": "protocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "survey",
+     "field": "samplingProtocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "survey",
+     "field": "samplingEffortProtocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "survey-assertion",
+     "field": "assertionProtocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "survey-protocol",
+     "field": "protocol_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    }
+   ],
+   "http://rs.tdwg.org/eco/terms/eventDurationValue": [
+    {
+     "table": "event",
+     "field": "eventDurationValue",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/eco/terms/eventDurationUnit": [
+    {
+     "table": "event",
+     "field": "eventDurationUnit",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/eventDate": [
+    {
+     "table": "event",
+     "field": "eventDate",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/eventTime": [
+    {
+     "table": "event",
+     "field": "eventTime",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/year": [
+    {
+     "table": "event",
+     "field": "year",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/month": [
+    {
+     "table": "event",
+     "field": "month",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/day": [
+    {
+     "table": "event",
+     "field": "day",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/verbatimEventDate": [
+    {
+     "table": "event",
+     "field": "verbatimEventDate",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/verbatimLocality": [
+    {
+     "table": "event",
+     "field": "verbatimLocality",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/verbatimElevation": [
+    {
+     "table": "event",
+     "field": "verbatimElevation",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/verbatimDepth": [
+    {
+     "table": "event",
+     "field": "verbatimDepth",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/verbatimLatitude": [
+    {
+     "table": "event",
+     "field": "verbatimLatitude",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/verbatimLongitude": [
+    {
+     "table": "event",
+     "field": "verbatimLongitude",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/verbatimCoordinateSystem": [
+    {
+     "table": "event",
+     "field": "verbatimCoordinateSystem",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/verbatimSRS": [
+    {
+     "table": "event",
+     "field": "verbatimSRS",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/locationID": [
+    {
+     "table": "event",
+     "field": "locationID",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/siteNumber": [
+    {
+     "table": "event",
+     "field": "siteNumber",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/higherGeographyID": [
+    {
+     "table": "event",
+     "field": "higherGeographyID",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/higherGeography": [
+    {
+     "table": "event",
+     "field": "higherGeography",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/continent": [
+    {
+     "table": "event",
+     "field": "continent",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/waterBody": [
+    {
+     "table": "event",
+     "field": "waterBody",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/islandGroup": [
+    {
+     "table": "event",
+     "field": "islandGroup",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/island": [
+    {
+     "table": "event",
+     "field": "island",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/country": [
+    {
+     "table": "event",
+     "field": "country",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/countryCode": [
+    {
+     "table": "event",
+     "field": "countryCode",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/stateProvince": [
+    {
+     "table": "event",
+     "field": "stateProvince",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/county": [
+    {
+     "table": "event",
+     "field": "county",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/municipality": [
+    {
+     "table": "event",
+     "field": "municipality",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/locality": [
+    {
+     "table": "event",
+     "field": "locality",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/minimumElevationInMeters": [
+    {
+     "table": "event",
+     "field": "minimumElevationInMeters",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/maximumElevationInMeters": [
+    {
+     "table": "event",
+     "field": "maximumElevationInMeters",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/verticalDatum": [
+    {
+     "table": "event",
+     "field": "verticalDatum",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/minimumDepthInMeters": [
+    {
+     "table": "event",
+     "field": "minimumDepthInMeters",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/maximumDepthInMeters": [
+    {
+     "table": "event",
+     "field": "maximumDepthInMeters",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/minimumDistanceAboveSurfaceInMeters": [
+    {
+     "table": "event",
+     "field": "minimumDistanceAboveSurfaceInMeters",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/maximumDistanceAboveSurfaceInMeters": [
+    {
+     "table": "event",
+     "field": "maximumDistanceAboveSurfaceInMeters",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/locationAccordingTo": [
+    {
+     "table": "event",
+     "field": "locationAccordingTo",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/locationRemarks": [
+    {
+     "table": "event",
+     "field": "locationRemarks",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/decimalLatitude": [
+    {
+     "table": "event",
+     "field": "decimalLatitude",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/decimalLongitude": [
+    {
+     "table": "event",
+     "field": "decimalLongitude",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/geodeticDatum": [
+    {
+     "table": "event",
+     "field": "geodeticDatum",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/coordinateUncertaintyInMeters": [
+    {
+     "table": "event",
+     "field": "coordinateUncertaintyInMeters",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/coordinatePrecision": [
+    {
+     "table": "event",
+     "field": "coordinatePrecision",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/pointRadiusSpatialFit": [
+    {
+     "table": "event",
+     "field": "pointRadiusSpatialFit",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/footprintWKT": [
+    {
+     "table": "event",
+     "field": "footprintWKT",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/footprintSRS": [
+    {
+     "table": "event",
+     "field": "footprintSRS",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/footprintSpatialFit": [
+    {
+     "table": "event",
+     "field": "footprintSpatialFit",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/georeferencedBy": [
+    {
+     "table": "event",
+     "field": "georeferencedBy",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/georeferencedDate": [
+    {
+     "table": "event",
+     "field": "georeferencedDate",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/georeferenceProtocol": [
+    {
+     "table": "event",
+     "field": "georeferenceProtocol",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/georeferenceSources": [
+    {
+     "table": "event",
+     "field": "georeferenceSources",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/georeferenceRemarks": [
+    {
+     "table": "event",
+     "field": "georeferenceRemarks",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/preferredSpatialRepresentation": [
+    {
+     "table": "event",
+     "field": "preferredSpatialRepresentation",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/occurrenceID": [
+    {
+     "table": "identification",
+     "field": "occurrence_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "material",
+     "field": "evidenceForOccurrence_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "occurrence",
+     "field": "occurrence_pk",
+     "ref": false,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "occurrence",
+     "field": "occurrenceID",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "occurrence",
+     "field": "isPartOfOccurrence_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "occurrence-agent-role",
+     "field": "occurrence_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "occurrence-assertion",
+     "field": "occurrence_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "occurrence-identifier",
+     "field": "occurrence_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "occurrence-media",
+     "field": "occurrence_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "occurrence-protocol",
+     "field": "occurrence_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "occurrence-reference",
+     "field": "occurrence_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "organism-interaction",
+     "field": "subjectOccurrence_fk",
+     "ref": true,
+     "isTable": false,
+     "required": true
+    },
+    {
+     "table": "organism-interaction",
+     "field": "relatedOccurrence_fk",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "organism-interaction",
+     "field": "relatedOccurrenceID",
+     "ref": true,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "organism-interaction",
+     "field": "externalRelatedOccurrenceID",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/scientificName": [
+    {
+     "table": "identification",
+     "field": "scientificName",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "identification-taxon",
+     "field": "scientificName",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "material",
+     "field": "scientificName",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "occurrence",
+     "field": "scientificName",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/protocolType": [
+    {
+     "table": "protocol",
+     "field": "protocolType",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/protocolDescription": [
+    {
+     "table": "protocol",
+     "field": "protocolDescription",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/eco/terms/protocolReferences": [
+    {
+     "table": "protocol",
+     "field": "protocolReferences",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    },
+    {
+     "table": "survey",
+     "field": "protocolReferences",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/protocolRemarks": [
+    {
+     "table": "protocol",
+     "field": "protocolRemarks",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/eco/terms/protocolNames": [
+    {
+     "table": "survey",
+     "field": "protocolNames",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/eco/terms/protocolDescriptions": [
+    {
+     "table": "survey",
+     "field": "protocolDescriptions",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/samplingProtocol": [
+    {
+     "table": "survey",
+     "field": "samplingProtocol",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/sampleSizeValue": [
+    {
+     "table": "survey",
+     "field": "sampleSizeValue",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/dwc/terms/sampleSizeUnit": [
+    {
+     "table": "survey",
+     "field": "sampleSizeUnit",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/eco/terms/samplingPerformedBy": [
+    {
+     "table": "survey",
+     "field": "samplingPerformedBy",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/eco/terms/isSamplingEffortReported": [
+    {
+     "table": "survey",
+     "field": "isSamplingEffortReported",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/eco/terms/samplingEffortProtocol": [
+    {
+     "table": "survey",
+     "field": "samplingEffortProtocol",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/eco/terms/samplingEffortValue": [
+    {
+     "table": "survey",
+     "field": "samplingEffortValue",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ],
+   "http://rs.tdwg.org/eco/terms/samplingEffortUnit": [
+    {
+     "table": "survey",
+     "field": "samplingEffortUnit",
+     "ref": false,
+     "isTable": false,
+     "required": false
+    }
+   ]
+  }
+ },
+ "info": {
+  "http://purl.org/dc/elements/1.1/type": {
+   "label": "Type",
+   "definition": "The nature or genre of the resource.",
+   "comments": "Must be populated with a value from the DCMI type vocabulary (https://www.dublincore.org/specifications/dublin-core/dcmi-type-vocabulary/2010-10-11/).",
+   "examples": "`StillImage`; `MovingImage`; `Sound`; `PhysicalObject`; `Event`; `Text`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/Protocol": {
+   "label": "Protocol",
+   "definition": "A method used during an action.",
+   "comments": "",
+   "examples": "`a pitfall trap method for sampling ground-dwelling arthropods`; `a point-radius georeferencing method`; `a linear regression model to estimate body mass from skeletal measurements`; `a Bayesian phylogenetic inference method`",
+   "source": "dwc-dp"
+  },
+  "http://rs.tdwg.org/dwc/terms/basisOfRecord": {
+   "label": "Basis Of Record",
+   "definition": "The specific nature of the data record.",
+   "comments": "Recommended best practice is to use a controlled vocabulary such as the set of local names of the identifiers for classes in Darwin Core.",
+   "examples": "`MaterialEntity`; `PreservedSpecimen`; `FossilSpecimen`; `LivingSpecimen`; `MaterialSample`; `Event`; `HumanObservation`; `MachineObservation`; `Taxon`; `Occurrence`; `MaterialCitation`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/continent": {
+   "label": "Continent",
+   "definition": "The name of the continent in which the dcterms:Location occurs.",
+   "comments": "Recommended best practice is to use a controlled vocabulary such as the Getty Thesaurus of Geographic Names. Recommended best practice is to leave this field blank if the dcterms:Location spans multiple entities at this administrative level or if the dcterms:Location might be in one or another of multiple possible entities at this level. Multiplicity and uncertainty of the geographic entity can be captured either in the term dwc:higherGeography or in the term dwc:locality, or both.",
+   "examples": "`Africa`; `Antarctica`; `Asia`; `Europe`; `North America`; `Oceania`; `South America`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/coordinatePrecision": {
+   "label": "Coordinate Precision",
+   "definition": "A decimal representation of the precision of the coordinates given in the dwc:decimalLatitude and dwc:decimalLongitude.",
+   "comments": "",
+   "examples": "`0.00001` (normal GPS limit for decimal degrees); `0.000278` (nearest second); `0.01667` (nearest minute); `1.0` (nearest degree)",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/coordinateUncertaintyInMeters": {
+   "label": "Coordinate Uncertainty In Meters",
+   "definition": "The horizontal distance (in meters) from the given dwc:decimalLatitude and dwc:decimalLongitude describing the smallest circle containing the whole of the dcterms:Location. Leave the value empty if the uncertainty is unknown, cannot be estimated, or is not applicable (because there are no coordinates). Zero is not a valid value for this term.",
+   "comments": "",
+   "examples": "`30` (reasonable lower limit on or after 2000-05-01 of a GPS reading under good conditions if the actual precision was not recorded at the time); `100` (reasonable lower limit before 2000-05-01 of a GPS reading under good conditions if the actual precision was not recorded at the time); `71` (uncertainty for a UTM coordinate having 100 meter precision and a known spatial reference system)",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/country": {
+   "label": "Country",
+   "definition": "The name of the country or major administrative unit in which the dcterms:Location occurs.",
+   "comments": "Recommended best practice is to use a controlled vocabulary such as the Getty Thesaurus of Geographic Names. Recommended best practice is to leave this field blank if the dcterms:Location spans multiple entities at this administrative level or if the dcterms:Location might be in one or another of multiple possible entities at this level. Multiplicity and uncertainty of the geographic entity can be captured either in the term dwc:higherGeography or in the term dwc:locality, or both.",
+   "examples": "`Denmark`; `Colombia`; `España`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/countryCode": {
+   "label": "Country Code",
+   "definition": "The standard code for the country in which the dcterms:Location occurs.",
+   "comments": "Recommended best practice is to use an ISO 3166-1-alpha-2 country code, or `ZZ` (for an unknown location or a location unassignable to a single country code), or `XZ` (for the high seas beyond national jurisdictions).",
+   "examples": "`AR`; `SV`; `XZ`; `ZZ`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/county": {
+   "label": "Second Order Division",
+   "definition": "The full, unabbreviated name of the next smaller administrative region than stateProvince (county, shire, department, etc.) in which the dcterms:Location occurs.",
+   "comments": "Recommended best practice is to use a controlled vocabulary such as the Getty Thesaurus of Geographic Names. Recommended best practice is to leave this field blank if the dcterms:Location spans multiple entities at this administrative level or if the dcterms:Location might be in one or another of multiple possible entities at this level. Multiplicity and uncertainty of the geographic entity can be captured either in the term dwc:higherGeography or in the term dwc:locality, or both.",
+   "examples": "`Missoula`; `Los Lagos`; `Mataró`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/day": {
+   "label": "Day",
+   "definition": "The integer day of the month on which the dwc:Event occurred.",
+   "comments": "",
+   "examples": "`9`; `28`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/decimalLatitude": {
+   "label": "Decimal Latitude",
+   "definition": "The geographic latitude (in decimal degrees, using the spatial reference system given in dwc:geodeticDatum) of the geographic center of a dcterms:Location. Positive values are north of the Equator, negative values are south of it. Legal values lie between -90 and 90, inclusive.",
+   "comments": "",
+   "examples": "`-41.0983423`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/decimalLongitude": {
+   "label": "Decimal Longitude",
+   "definition": "The geographic longitude (in decimal degrees, using the spatial reference system given in dwc:geodeticDatum) of the geographic center of a dcterms:Location. Positive values are east of the Greenwich Meridian, negative values are west of it. Legal values lie between -180 and 180, inclusive.",
+   "comments": "",
+   "examples": "`-121.1761111`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/eventDate": {
+   "label": "Event Date",
+   "definition": "The date-time or interval during which a dwc:Event occurred. For occurrences, this is the date-time when the dwc:Event was recorded. Not suitable for a time in a geological context.",
+   "comments": "Recommended best practice is to use a date that conforms to ISO 8601-1:2019.",
+   "examples": "`1963-03-08T14:07-06:00` (8 Mar 1963 at or after 2:07pm and before 2:08pm in the time zone six hours earlier than UTC); `2009-02-20T08:40Z` (20 February 2009 at or after 8:40am and before 8:41 UTC); `2018-08-29T15:19` (29 August 2018 at or after 3:19pm and before 3:20pm local time); `1809-02-12` (within the day 12 February 1809); `1906-06` (in the month of June 1906); `1971` (in the year 1971); `2007-03-01T13:00:00Z/2008-05-11T15:30:00Z` (some time within the interval beginning 1 March 2007 at 1pm UTC and before 11 May 2008 at 3:30pm UTC); `1900/1909` (some time within the interval between the beginning of the year 1900 and before the year 1909); `2007-11-13/15` (some time in the interval between the beginning of 13 November 2007 and before 15 November 2007)",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/eventID": {
+   "label": "Event ID",
+   "definition": "An identifier for the set of information associated with a dwc:Event (something that occurs at a place and time). May be a global unique identifier or an identifier specific to the data set.",
+   "comments": "",
+   "examples": "`INBO:VIS:Ev:00009375`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/eventTime": {
+   "label": "Event Time",
+   "definition": "The time or interval during which a dwc:Event occurred.",
+   "comments": "Recommended best practice is to use a time of day that conforms to ISO 8601-1:2019.",
+   "examples": "`14:07-06:00` (at or after 2:07pm and before 2:08pm in the time zone six hours earlier than UTC); `08:40:21Z` (at or after 8:40:21am and before 8:41:22am UTC); `13:00:00Z/15:30:00Z` (at or after 1pm and before 3:30pm UTC)",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/footprintSRS": {
+   "label": "Footprint SRS",
+   "definition": "The ellipsoid, geodetic datum, or spatial reference system (SRS) upon which the geometry given in dwc:footprintWKT is based.",
+   "comments": "Recommended best practice is to use the EPSG code of the SRS, if known. Otherwise use a controlled vocabulary for the name or code of the geodetic datum, if known. Otherwise use a controlled vocabulary for the name or code of the ellipsoid, if known. If none of these is known, use the value `not recorded`. It is also permitted to provide the SRS in Well-Known-Text, especially if no EPSG code provides the necessary values for the attributes of the SRS. Do not use this term to describe the SRS of the dwc:decimalLatitude and dwc:decimalLongitude, nor of any verbatim coordinates - use the dwc:geodeticDatum and dwc:verbatimSRS instead. This term has an equivalent in the dwciri: namespace that allows only an IRI as a value, whereas this term allows for any string literal value.",
+   "examples": "`EPSG:4326`; `GEOGCS[\"GCS_WGS_1984\", DATUM[\"D_WGS_1984\", SPHEROID[\"WGS_1984\",6378137,298.257223563]], PRIMEM[\"Greenwich\",0], UNIT[\"Degree\",0.0174532925199433]]` (WKT for the standard WGS84 Spatial Reference System EPSG:4326); `not recorded`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/footprintSpatialFit": {
+   "label": "Footprint Spatial Fit",
+   "definition": "The ratio of the area of the dwc:footprintWKT to the area of the true (original, or most specific) spatial representation of the dcterms:Location. Legal values are 0, greater than or equal to 1, or undefined. A value of 1 is an exact match or 100% overlap. A value of 0 should be used if the given dwc:footprintWKT does not completely contain the original representation. The dwc:footprintSpatialFit is undefined (and should be left empty) if the original representation is any geometry without area (e.g., a point or polyline) and without uncertainty and the given georeference is not that same geometry (without uncertainty). If both the original and the given georeference are the same point, the dwc:footprintSpatialFit is 1.",
+   "comments": "Detailed explanations with graphical examples can be found in the Georeferencing Best Practices, Chapman and Wieczorek, 2020 (https://doi.org/10.15468/doc-gg7h-s853).",
+   "examples": "`0`; `1`; `1.5708`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/footprintWKT": {
+   "label": "Footprint WKT",
+   "definition": "A Well-Known Text (WKT) representation of the shape (footprint, geometry) that defines the dcterms:Location. A dcterms:Location may have both a point-radius representation (see dwc:decimalLatitude) and a footprint representation, and they may differ from each other.",
+   "comments": "This term has an equivalent in the dwciri: namespace that allows only an IRI as a value, whereas this term allows for any string literal value.",
+   "examples": "`POLYGON ((10 20, 11 20, 11 21, 10 21, 10 20))` (the one-degree bounding box with opposite corners at longitude=10, latitude=20 and longitude=11, latitude=21)",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/geodeticDatum": {
+   "label": "Geodetic Datum",
+   "definition": "The ellipsoid, geodetic datum, or spatial reference system (SRS) upon which the geographic coordinates given in dwc:decimalLatitude and dwc:decimalLongitude are based.",
+   "comments": "Recommended best practice is to use the EPSG code of the SRS, if known. Otherwise use a controlled vocabulary for the name or code of the geodetic datum, if known. Otherwise use a controlled vocabulary for the name or code of the ellipsoid, if known. If none of these is known, use the value `not recorded`. This term has an equivalent in the dwciri: namespace that allows only an IRI as a value, whereas this term allows for a string literal value.",
+   "examples": "`EPSG:4326`; `WGS84`; `NAD27`; `Campo Inchauspe`; `European 1950`; `Clarke 1866`; `not recorded`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/georeferenceProtocol": {
+   "label": "Georeference Protocol",
+   "definition": "A description or reference to the methods used to determine the spatial footprint, coordinates, and uncertainties.",
+   "comments": "This term has an equivalent in the dwciri: namespace that allows only an IRI as a value, whereas this term allows for any string literal value.",
+   "examples": "`Georeferencing Quick Reference Guide (Zermoglio et al. 2020, https://doi.org/10.35035/e09p-h128)`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/georeferenceRemarks": {
+   "label": "Georeference Remarks",
+   "definition": "Comments or notes about the spatial description determination, explaining assumptions made in addition or opposition to the those formalized in the method referred to in dwc:georeferenceProtocol.",
+   "comments": "",
+   "examples": "`Assumed distance by road (Hwy. 101)`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/georeferenceSources": {
+   "label": "Georeference Sources",
+   "definition": "A list (concatenated and separated) of maps, gazetteers, or other resources used to georeference the dcterms:Location, described specifically enough to allow anyone in the future to use the same resources.",
+   "comments": "Recommended best practice is to separate the values in a list with space vertical bar space (` | `). This term has an equivalent in the dwciri: namespace that allows only an IRI as a value, whereas this term allows for any string literal value.",
+   "examples": "`https://www.geonames.org/`; `USGS 1:24000 Florence Montana Quad 1967 | Terrametrics 2008 on Google Earth`; `GeoLocate`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/georeferencedBy": {
+   "label": "Georeferenced By",
+   "definition": "A list (concatenated and separated) of names of people, groups, or organizations who determined the georeference (spatial representation) for the dcterms:Location.",
+   "comments": "Recommended best practice is to separate the values in a list with space vertical bar space (` | `). This term has an equivalent in the dwciri: namespace that allows only an IRI as a value, whereas this term allows for any string literal value.",
+   "examples": "`Brad Millen (ROM)`; `Kristina Yamamoto | Janet Fang`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/georeferencedDate": {
+   "label": "Georeferenced Date",
+   "definition": "The date on which the dcterms:Location was georeferenced.",
+   "comments": "Recommended best practice is to use a date that conforms to ISO 8601-1:2019.",
+   "examples": "`1963-03-08T14:07-06:00` (8 Mar 1963 at or after 2:07pm and before 2:08pm in the time zone six hours earlier than UTC); `2009-02-20T08:40Z` (20 February 2009 at or after 8:40am and before 8:41 UTC); `2018-08-29T15:19` (29 August 2018 at or after 3:19pm and before 3:20pm local time); `1809-02-12` (within the day 12 February 1809); `1906-06` (in the month of June 1906); `1971` (in the year 1971); `2007-03-01T13:00:00Z/2008-05-11T15:30:00Z` (some time within the interval beginning 1 March 2007 at 1pm UTC and before 11 May 2008 at 3:30pm UTC); `1900/1909` (some time within the interval between the beginning of the year 1900 and before the year 1909); `2007-11-13/15` (some time in the interval between the beginning of 13 November 2007 and before 15 November 2007)",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/higherGeography": {
+   "label": "Higher Geography",
+   "definition": "A list (concatenated and separated) of geographic names less specific than the information captured in the dwc:locality term.",
+   "comments": "Recommended best practice is to separate the values in a list with space vertical bar space (` | `), with terms in order from least specific to most specific.",
+   "examples": "`North Atlantic Ocean`; `South America | Argentina | Patagonia | Parque Nacional Nahuel Huapi | Neuquén | Los Lagos` with accompanying values `South America` (continent) `Argentina` (country), `Neuquén` (first order division), and `Los Lagos` (second order division)",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/higherGeographyID": {
+   "label": "Higher Geography ID",
+   "definition": "An identifier for the geographic region within which the dcterms:Location occurred.",
+   "comments": "Recommended best practice is to use a persistent identifier from a controlled vocabulary such as the Getty Thesaurus of Geographic Names.",
+   "examples": "`http://vocab.getty.edu/tgn/1002002` (Antártida e Islas del Atlántico Sur, Territorio Nacional de la Tierra del Fuego, Argentina).",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/island": {
+   "label": "Island",
+   "definition": "The name of the island on or near which the dcterms:Location occurs.",
+   "comments": "Recommended best practice is to use a controlled vocabulary such as the Getty Thesaurus of Geographic Names.",
+   "examples": "`Nosy Be`; `Bikini Atoll`; `Vancouver`; `Viti Levu`; `Zanzibar`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/islandGroup": {
+   "label": "Island Group",
+   "definition": "The name of the island group in which the dcterms:Location occurs.",
+   "comments": "Recommended best practice is to use a controlled vocabulary such as the Getty Thesaurus of Geographic Names.",
+   "examples": "`Alexander Archipelago`; `Archipiélago Diego Ramírez`; `Seychelles`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/locality": {
+   "label": "Locality",
+   "definition": "The specific description of the place.",
+   "comments": "Less specific geographic information can be provided in other geographic terms (dwc:higherGeography, dwc:continent, dwc:country, dwc:stateProvince, dwc:county, dwc:municipality, dwc:waterBody, dwc:island, dwc:islandGroup). This term may contain information modified from the original to correct perceived errors or standardize the description.",
+   "examples": "`Bariloche, 25 km NNE via Ruta Nacional 40 (=Ruta 237)`; `Queets Rainforest, Olympic National Park`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/locationAccordingTo": {
+   "label": "Location According To",
+   "definition": "Information about the source of this dcterms:Location information. Could be a publication (gazetteer), institution, or team of individuals.",
+   "comments": "This term has an equivalent in the dwciri: namespace that allows only an IRI as a value, whereas this term allows for any string literal value.",
+   "examples": "`Getty Thesaurus of Geographic Names`; `GADM`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/locationID": {
+   "label": "Location ID",
+   "definition": "An identifier for the set of dcterms:Location information. May be a global unique identifier or an identifier specific to the data set.",
+   "comments": "",
+   "examples": "`https://opencontext.org/subjects/768A875F-E205-4D0B-DE55-BAB7598D0FD1`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/locationRemarks": {
+   "label": "Location Remarks",
+   "definition": "Comments or notes about the dcterms:Location.",
+   "comments": "",
+   "examples": "`under water since 2005`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/maximumDepthInMeters": {
+   "label": "Maximum Depth In Meters",
+   "definition": "The greater depth of a range of depth below the local surface, in meters.",
+   "comments": "",
+   "examples": "`0`; `200`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/maximumDistanceAboveSurfaceInMeters": {
+   "label": "Maximum Distance Above Surface In Meters",
+   "definition": "The greater distance in a range of distance from a reference surface in the vertical direction, in meters. Use positive values for locations above the surface, negative values for locations below. If depth measures are given, the reference surface is the location given by the depth, otherwise the reference surface is the location given by the elevation.",
+   "comments": "",
+   "examples": "`-1.5` (below the surface); `4.2` (above the surface); For a 1.5 meter sediment core from the bottom of a lake (at depth 20m) at 300m elevation: verbatimElevation: `300m` minimumElevationInMeters: `300`, maximumElevationInMeters: `300`, verbatimDepth: `20m`, minimumDepthInMeters: `20`, maximumDepthInMeters: `20`, minimumDistanceAboveSurfaceInMeters: `0`, maximumDistanceAboveSurfaceInMeters: `-1.5`.",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/maximumElevationInMeters": {
+   "label": "Maximum Elevation In Meters",
+   "definition": "The upper limit of the range of elevation (altitude, usually above sea level), in meters.",
+   "comments": "",
+   "examples": "`-205`; `1236`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/minimumDepthInMeters": {
+   "label": "Minimum Depth In Meters",
+   "definition": "The lesser depth of a range of depth below the local surface, in meters.",
+   "comments": "",
+   "examples": "`0`; `100`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/minimumDistanceAboveSurfaceInMeters": {
+   "label": "Minimum Distance Above Surface In Meters",
+   "definition": "The lesser distance in a range of distance from a reference surface in the vertical direction, in meters. Use positive values for locations above the surface, negative values for locations below. If depth measures are given, the reference surface is the location given by the depth, otherwise the reference surface is the location given by the elevation.",
+   "comments": "",
+   "examples": "`-1.5` (below the surface); `4.2` (above the surface); For a 1.5 meter sediment core from the bottom of a lake (at depth 20m) at 300m elevation: verbatimElevation: `300m` minimumElevationInMeters: `300`, maximumElevationInMeters: `300`, verbatimDepth: `20m`, minimumDepthInMeters: `20`, maximumDepthInMeters: `20`, minimumDistanceAboveSurfaceInMeters: `0`, maximumDistanceAboveSurfaceInMeters: `-1.5`.",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/minimumElevationInMeters": {
+   "label": "Minimum Elevation In Meters",
+   "definition": "The lower limit of the range of elevation (altitude, usually above sea level), in meters.",
+   "comments": "",
+   "examples": "`-100`; `802`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/month": {
+   "label": "Month",
+   "definition": "The integer month in which the dwc:Event occurred.",
+   "comments": "",
+   "examples": "`1` (January); `10` (October)",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/municipality": {
+   "label": "Third Order Division",
+   "definition": "The full, unabbreviated name of the next smaller administrative region than county (city, municipality, etc.) in which the dcterms:Location occurs. Do not use this term for a nearby named place that does not contain the actual dcterms:Location.",
+   "comments": "Recommended best practice is to use a controlled vocabulary such as the Getty Thesaurus of Geographic Names. Recommended best practice is to leave this field blank if the dcterms:Location spans multiple entities at this administrative level or if the dcterms:Location might be in one or another of multiple possible entities at this level. Multiplicity and uncertainty of the geographic entity can be captured either in the term dwc:higherGeography or in the term dwc:locality, or both.",
+   "examples": "`Holzminden`; `Araçatuba`; `Ga-Segonyana`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/occurrenceID": {
+   "label": "Occurrence ID",
+   "definition": "An identifier for the dwc:Occurrence (as opposed to a particular digital record of the dwc:Occurrence). In the absence of a persistent global unique identifier, construct one from a combination of identifiers in the record that will most closely make the dwc:occurrenceID globally unique.",
+   "comments": "Recommended best practice is to use a persistent, globally unique identifier.",
+   "examples": "`http://arctos.database.museum/guid/MSB:Mamm:233627`; `000866d2-c177-4648-a200-ead4007051b9`; `urn:catalog:UWBM:Bird:89776`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/pointRadiusSpatialFit": {
+   "label": "Point Radius Spatial Fit",
+   "definition": "The ratio of the area of the point-radius (dwc:decimalLatitude, dwc:decimalLongitude, dwc:coordinateUncertaintyInMeters) to the area of the true (original, or most specific) spatial representation of the dcterms:Location. Legal values are 0, greater than or equal to 1, or undefined. A value of 1 is an exact match or 100% overlap. A value of 0 should be used if the given point-radius does not completely contain the original representation. The dwc:pointRadiusSpatialFit is undefined (and should be left empty) if the original representation is any geometry without area (e.g., a point or polyline) and without uncertainty and the given georeference is not that same geometry (without uncertainty). If both the original and the given georeference are the same point, the dwc:pointRadiusSpatialFit is 1.",
+   "comments": "Detailed explanations with graphical examples can be found in the Georeferencing Best Practices, Chapman and Wieczorek, 2020 (https://doi.org/10.15468/doc-gg7h-s853).",
+   "examples": "`0`; `1`; `1.5708`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/preferredSpatialRepresentation": {
+   "label": "Preferred Spatial Representation",
+   "definition": "An indication of which spatial representation best represents the dcterms:Location.",
+   "comments": "Recommended best practice is to use a controlled vocabulary. This term has an equivalent in the dwciri: namespace that allows only an IRI as a value, whereas this term allows for any string literal value.",
+   "examples": "`point-radius`; `footprint`",
+   "source": "dwc-dp"
+  },
+  "http://rs.tdwg.org/dwc/terms/protocolDescription": {
+   "label": "Protocol Description",
+   "definition": "A detailed description of a dwc:Protocol.",
+   "comments": "",
+   "examples": "",
+   "source": "dwc-dp"
+  },
+  "http://rs.tdwg.org/dwc/terms/protocolID": {
+   "label": "Protocol (Primary Key)",
+   "definition": "A unique identifier for a dwc:Protocol.",
+   "comments": "The value in this field MAY be changed in aggregation to guarantee uniqueness.",
+   "examples": "",
+   "source": "dwc-dp"
+  },
+  "http://rs.tdwg.org/dwc/terms/protocolReferences": {
+   "label": "Protocol References",
+   "definition": "A list (concatenated and separated) of dcterms:BibliographicResources used in a dwc:Protocol.",
+   "comments": "Recommended best practice is to separate multiple values in a list with space vertical bar space (` | `).",
+   "examples": "`Penguins from space: faecal stains reveal the location of emperor penguin colonies, https://doi.org/10.1111/j.1466-8238.2009.00467.x`",
+   "source": "term-versions"
+  },
+  "http://rs.tdwg.org/dwc/terms/protocolRemarks": {
+   "label": "Protocol Remarks",
+   "definition": "Comments or notes about a dwc:Protocol.",
+   "comments": "",
+   "examples": "",
+   "source": "dwc-dp"
+  },
+  "http://rs.tdwg.org/dwc/terms/protocolType": {
+   "label": "Protocol Type",
+   "definition": "A category that best matches the nature of a dwc:Protocol.",
+   "comments": "Recommended best practice is to use a controlled vocabulary.",
+   "examples": "`measurement`; `georeference`; `chronometric age`; `chronometric age conversion`; `sampling effort`",
+   "source": "dwc-dp"
+  },
+  "http://rs.tdwg.org/dwc/terms/sampleSizeUnit": {
+   "label": "Sample Size Unit",
+   "definition": "The unit of measurement of the size (time duration, length, area, or volume) of a sample in a sampling dwc:Event.",
+   "comments": "A dwc:sampleSizeUnit must have a corresponding dwc:sampleSizeValue, e.g., `5` for dwc:sampleSizeValue with `m` for dwc:sampleSizeUnit. This term has an equivalent in the dwciri: namespace that allows only an IRI as a value, whereas this term allows for any string literal value.",
+   "examples": "`minute`; `hour`; `day`; `metre`; `square metre`; `cubic metre`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/sampleSizeValue": {
+   "label": "Sample Size Value",
+   "definition": "A numeric value for a measurement of the size (time duration, length, area, or volume) of a sample in a sampling dwc:Event.",
+   "comments": "A dwc:sampleSizeValue must have a corresponding dwc:sampleSizeUnit.",
+   "examples": "`5` (sampleSizeValue) with `metre` (sampleSizeUnit)",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/samplingEffort": {
+   "label": "Sampling Effort",
+   "definition": "The amount of effort expended during a dwc:Event.",
+   "comments": "",
+   "examples": "`40 trap-nights`; `10 observer-hours`; `10 km by foot`; `30 km by car`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/samplingProtocol": {
+   "label": "Sampling Protocol",
+   "definition": "The names of, references to, or descriptions of the methods or protocols used during a dwc:Event.",
+   "comments": "Recommended best practice is describe a dwc:Event with no more than one sampling protocol. In the case of a summary Event with multiple protocols, in which a specific protocol can not be attributed to specific dwc:Occurrences, the recommended best practice is to separate the values in a list with space vertical bar space (` | `). This term has an equivalent in the dwciri: namespace that allows only an IRI as a value, whereas this term allows for any string literal value.",
+   "examples": "`UV light trap`; `mist net`; `bottom trawl`; `ad hoc observation | point count`; `Penguins from space: faecal stains reveal the location of emperor penguin colonies, https://doi.org/10.1111/j.1466-8238.2009.00467.x`; `Takats et al. 2001. Guidelines for Nocturnal Owl Monitoring in North America. Beaverhill Bird Observatory and Bird Studies Canada, Edmonton, Alberta. 32 pp., http://www.bsc-eoc.org/download/Owl.pdf`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/scientificName": {
+   "label": "Scientific Name",
+   "definition": "The full scientific name, with authorship and date information if known. When forming part of a dwc:Identification, this should be the name in lowest level taxonomic rank that can be determined. This term should not contain identification qualifications, which should instead be supplied in the dwc:identificationQualifier term.",
+   "comments": "This term should not contain identification qualifications, which should instead be supplied in the IdentificationQualifier term. When applied to an Organism or Occurrence, this term should be used to represent the scientific name that was applied to the associated Organism in accordance with the Taxon to which it was or is currently identified. Names should be compliant to the most recent nomenclatural code. For example, names of hybrids for algae, fungi and plants should follow the rules of the International Code of Nomenclature for algae, fungi, and plants (Schenzhen Code Articles H.1, H.2 and H.3). Thus, use the multiplication sign `×` (Unicode `U+00D7`, HTML `&times;`) to identify a hybrid, not `x` or `X`, if possible.",
+   "examples": "`Coleoptera` (order); `Vespertilionidae` (family); `Manis` (genus); `Ctenomys sociabilis` (genus + specificEpithet); `Ambystoma tigrinum diaboli` (genus + specificEpithet + infraspecificEpithet); `Roptrocerus typographi (Györfi, 1952)` (genus + specificEpithet + scientificNameAuthorship); `Quercus agrifolia var. oxyadenia (Torr.) J.T. Howell` (genus + specificEpithet + taxonRank + infraspecificEpithet + scientificNameAuthorship); `×Agropogon littoralis (Sm.) C. E. Hubb.`; `Mentha ×smithiana R. A. Graham`; `Agrostis stolonifera L. × Polypogon monspeliensis (L.) Desf.`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/siteNumber": {
+   "label": "Site Number",
+   "definition": "An identifier (preferably globally unambiguous) for a named site.",
+   "comments": "",
+   "examples": "`USGS CENO LOC 21387`",
+   "source": "dwc-dp"
+  },
+  "http://rs.tdwg.org/dwc/terms/stateProvince": {
+   "label": "First Order Division",
+   "definition": "The name of the next smaller administrative region than country (state, province, canton, department, region, etc.) in which the dcterms:Location occurs.",
+   "comments": "Recommended best practice is to use a controlled vocabulary such as the Getty Thesaurus of Geographic Names. Recommended best practice is to leave this field blank if the dcterms:Location spans multiple entities at this administrative level or if the dcterms:Location might be in one or another of multiple possible entities at this level. Multiplicity and uncertainty of the geographic entity can be captured either in the term dwc:higherGeography or in the term dwc:locality, or both.",
+   "examples": "`Montana`; `Minas Gerais`; `Córdoba`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/verbatimCoordinateSystem": {
+   "label": "Verbatim Coordinate System",
+   "definition": "The coordinate format for the dwc:verbatimLatitude and dwc:verbatimLongitude or the dwc:verbatimCoordinates of the dcterms:Location.",
+   "comments": "Recommended best practice is to use a controlled vocabulary. This term has an equivalent in the dwciri: namespace that allows only an IRI as a value, whereas this term allows for any string literal value.",
+   "examples": "`decimal degrees`; `degrees decimal minutes`; `degrees minutes seconds`; `UTM`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/verbatimDepth": {
+   "label": "Verbatim Depth",
+   "definition": "The original description of the depth below the local surface.",
+   "comments": "",
+   "examples": "`100-200 m`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/verbatimElevation": {
+   "label": "Verbatim Elevation",
+   "definition": "The original description of the elevation (altitude, usually above sea level) of the Location.",
+   "comments": "",
+   "examples": "`100-200 m`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/verbatimEventDate": {
+   "label": "Verbatim EventDate",
+   "definition": "The verbatim original representation of the date and time information for a dwc:Event.",
+   "comments": "",
+   "examples": "`spring 1910`; `Marzo 2002`; `1999-03-XX`; `17IV1934`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/verbatimLatitude": {
+   "label": "Verbatim Latitude",
+   "definition": "The verbatim original latitude of the dcterms:Location. The coordinate ellipsoid, geodeticDatum, or full Spatial Reference System (SRS) for these coordinates should be stored in dwc:verbatimSRS and the coordinate system should be stored in dwc:verbatimCoordinateSystem.",
+   "comments": "",
+   "examples": "`41 05 54.03S`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/verbatimLocality": {
+   "label": "Verbatim Locality",
+   "definition": "The original textual description of the place.",
+   "comments": "",
+   "examples": "`25 km NNE Bariloche por R. Nac. 237`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/verbatimLongitude": {
+   "label": "Verbatim Longitude",
+   "definition": "The verbatim original longitude of the dcterms:Location. The coordinate ellipsoid, geodeticDatum, or full Spatial Reference System (SRS) for these coordinates should be stored in dwc:verbatimSRS and the coordinate system should be stored in dwc:verbatimCoordinateSystem.",
+   "comments": "",
+   "examples": "`121d 10' 34\" W`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/verbatimSRS": {
+   "label": "Verbatim SRS",
+   "definition": "The ellipsoid, geodetic datum, or spatial reference system (SRS) upon which coordinates given in dwc:verbatimLatitude and dwc:verbatimLongitude, or dwc:verbatimCoordinates are based.",
+   "comments": "Recommended best practice is to use the EPSG code of the SRS, if known. Otherwise use a controlled vocabulary for the name or code of the geodetic datum, if known. Otherwise use a controlled vocabulary for the name or code of the ellipsoid, if known. If none of these is known, use the value `not recorded`. This term has an equivalent in the dwciri: namespace that allows only an IRI as a value, whereas this term allows for any string literal value.",
+   "examples": "`EPSG:4326`; `WGS84`; `NAD27`; `Campo Inchauspe`; `European 1950`; `Clarke 1866`; `not recorded`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/verticalDatum": {
+   "label": "Vertical Datum",
+   "definition": "The vertical datum used as the reference upon which the values in the elevation terms are based.",
+   "comments": "Recommended best practice is to use a controlled vocabulary. This term has an equivalent in the dwciri: namespace that allows only an IRI as a value, whereas this term allows for any string literal value.",
+   "examples": "`EGM84`; `EGM96`; `EGM2008`; `PGM2000A`; `PGM2004`; `PGM2006`; `PGM2007`; `EPSG:7030`; `not recorded`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/waterBody": {
+   "label": "Water Body",
+   "definition": "The name of the water body in which the dcterms:Location occurs.",
+   "comments": "Recommended best practice is to use a controlled vocabulary such as the Getty Thesaurus of Geographic Names.",
+   "examples": "`Indian Ocean`; `Baltic Sea`; `Hudson River`; `Lago Nahuel Huapi`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/dwc/terms/year": {
+   "label": "Year",
+   "definition": "The four-digit year in which the dwc:Event occurred, according to the Common Era Calendar.",
+   "comments": "",
+   "examples": "`1160`; `2008`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/eco/terms/eventDurationUnit": {
+   "label": "Event Duration Unit",
+   "definition": "The units associated with the eco:eventDurationValue.",
+   "comments": "Recommended best practice is to use a controlled vocabulary. This term has an equivalent in the ecoiri: namespace that allows only an IRI as a value, whereas this term allows for any string literal value.",
+   "examples": "`minutes`; `hours`; `days`; `months`; `years`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/eco/terms/eventDurationValue": {
+   "label": "Event Duration Value",
+   "definition": "The numeric value for the duration of the dwc:Event.",
+   "comments": "An eco:eventDurationValue must have a corresponding eco:eventDurationUnit.",
+   "examples": "`1`; `30`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/eco/terms/isSamplingEffortReported": {
+   "label": "Is Sampling Effort Reported",
+   "definition": "The sampling effort associated with the dwc:Event was reported.",
+   "comments": "Typically values of effort would be captured under the terms eco:samplingEffortValue and eco:samplingEffortUnit.",
+   "examples": "`true`; `false`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/eco/terms/protocolDescriptions": {
+   "label": "Protocol Descriptions",
+   "definition": "A detailed description of the methods used during the dwc:Event.",
+   "comments": "This description should be associated with protocols provided in eco:protocolNames. The description may include deviations from a protocol referred to in eco:protocolReferences. Recommended good practice is to provide information about instruments used, calibration, etc. Recommended best practice is to separate multiple values in a list with space vertical bar space ( | ).",
+   "examples": "`Three conventional harp traps (3.2m ht x 2.2m w) were established in flight path zones for a period of 4 hrs at dawn and dusk for a total of 10 trap nights. Traps were visited on an hourly basis during each deployment period and the trap catch recorded for species, size, weight, sex, age and maternal status.`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/eco/terms/protocolNames": {
+   "label": "Protocol Names",
+   "definition": "Categorical descriptive names for the methods used during the dwc:Event.",
+   "comments": "Recommended best practice is to use a controlled vocabulary and separate multiple values in a list with space vertical bar space ( | ). This term has an equivalent in the ecoiri: namespace that allows only an IRI as a value, whereas this term allows for any string literal value.",
+   "examples": "`boxTrapping`; `floraInventory`; `boxTrapping | funnelTrapping`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/eco/terms/protocolReferences": {
+   "label": "Protocol References",
+   "definition": "The references to the methods used during the dwc:Event.",
+   "comments": "Recommended best practice is to separate multiple values in a list with space vertical bar space ( | ).",
+   "examples": "`Penguins from space: faecal stains reveal the location of emperor penguin colonies, https://doi.org/10.1111/j.1466-8238.2009.00467.x`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/eco/terms/samplingEffortProtocol": {
+   "label": "Sampling Effort Protocol",
+   "definition": "A description of or reference (publication or URL) to the methods used to determine the sampling effort.",
+   "comments": "This description should be associated with the values reported in eco:samplingEffortValue and eco:samplingEffortUnit. This is a specialization of eco:protocolDescriptions focused on effort, distinct from the survey method. The effort relates to the intensity of sampling and therefore can assist in interpreting estimates of completeness. This term has an equivalent in the ecoiri: namespace that allows only an IRI as a value, whereas this term allows for any string literal value.",
+   "examples": "`40 box traps deployed at even spacings along 4 parallel 100m transects placed 50m apart and visited at 6 hourly intervals over a 48 hour period`; `2 people occupying a bird hide for a period of 8 hours and undertaking a 30 minute count of species within the 150 degree field of view every 2 hours`; `A single baited camera trap station with motion sensor trigger, deployed for a period of 10 days and configured for detecting large fauna moving through a known traffic way`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/eco/terms/samplingEffortUnit": {
+   "label": "Sampling Effort Unit",
+   "definition": "The units associated with the eco:samplingEffortValue.",
+   "comments": "Recommended best practice is to use a controlled vocabulary. This term has an equivalent in the ecoiri: namespace that allows only an IRI as a value, whereas this term allows for any string literal value.",
+   "examples": "`trapHours`; `personHours`; `trapDays`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/eco/terms/samplingEffortValue": {
+   "label": "Sampling Effort Value",
+   "definition": "The numeric value for the sampling effort expended during the dwc:Event.",
+   "comments": "This term is meant to capture the total sampling effort value. To express details of how the effort was determined use eco:samplingEffortProtocol. For compilations it is recommend not to infer effort. An eco:samplingEffortValue must have a corresponding eco:samplingEffortUnit.",
+   "examples": "`1900`; `40`; `5.5`",
+   "source": "gbif"
+  },
+  "http://rs.tdwg.org/eco/terms/samplingPerformedBy": {
+   "label": "Sampling Performed By",
+   "definition": "A person, group, or organization responsible for recording the dwc:Event.",
+   "comments": "The sampling dwc:Event could be at any level of hierarchy. In the case of a higher level (parent) dwc:Event, include all the organizations or people involved in the child dwc:Events that contributed to the parent dwc:Event. Recommended best practice is to separate multiple values in a list with space vertical bar space ( | ). This term has an equivalent in the ecoiri: namespace that allows only an IRI as a value, whereas this term allows for any string literal value.",
+   "examples": "`North American Butterfly Association`; `KK Wall`",
+   "source": "gbif"
+  }
+ }
+}

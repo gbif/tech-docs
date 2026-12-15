@@ -83,7 +83,7 @@ It does mean links to the OpenAPI documentation need the version to be specified
 
 ==== Recommended terms by guide
 
-The data is in link:supplemental_ui/data/term-recommendations[`supplemental_ui/data/term-recommendations/*.csv`]; the columns are explained at the end of link:en/data-publishing/modules/ROOT/pages/term-recommendations.adoc[`term-recommendations.adoc`].
+The data is in link:supplemental_ui/data/term-recommendations[`supplemental_ui/data/term-recommendations/*.csv`]; the columns are explained at the end of link:en/data-publishing/modules/ROOT/pages/term-recommendations.adoc[`term-recommendations.adoc`].  After changing them, or when GBIF publishes new versions, run `python3 fetch-term-info.py` to refresh `term-info.json` (term definitions and tables) and commit it; the site build does not do this.
 
 === Site theme
 
