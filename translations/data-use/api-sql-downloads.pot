@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-11-09 14:14+0000\n"
+"POT-Creation-Date: 2026-12-15 13:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -722,7 +722,7 @@ msgstr ""
 
 #. type: Plain text
 #: en/data-use/modules/ROOT/pages/api-sql-downloads.adoc:341
-msgid "Newlines, if used, should be replaced with either spaces ` ` or `\\n`"
+msgid "Newlines, if used, should be replaced with either spaces or `\\n`"
 msgstr ""
 
 #. type: delimited block -

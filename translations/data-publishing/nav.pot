@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-10-21 13:03+0000\n"
+"POT-Creation-Date: 2026-12-15 13:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -44,26 +44,31 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: en/data-publishing/modules/ROOT/nav.adoc:9
-msgid "xref:multimedia-publishing.adoc[Publishing multimedia]"
+#: en/data-publishing/modules/ROOT/nav.adoc:8
+msgid "xref:term-recommendations.adoc[Recommended terms by guide **Test**]"
 msgstr ""
 
 #. type: Plain text
 #: en/data-publishing/modules/ROOT/nav.adoc:10
-msgid "xref:register-dataset-api.adoc[Register a dataset using the API]"
+msgid "xref:multimedia-publishing.adoc[Publishing multimedia]"
 msgstr ""
 
 #. type: Plain text
 #: en/data-publishing/modules/ROOT/nav.adoc:11
+msgid "xref:register-dataset-api.adoc[Register a dataset using the API]"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/nav.adoc:12
 msgid "xref:LSID-lookup.adoc[Processing of Taxonomic Identifiers in GBIF]"
 msgstr ""
 
 #. type: Plain text
-#: en/data-publishing/modules/ROOT/nav.adoc:12
+#: en/data-publishing/modules/ROOT/nav.adoc:13
 msgid "xref:local-contexts-pilot.adoc[LocalContexts Pilot]"
 msgstr ""
 
 #. type: Plain text
-#: en/data-publishing/modules/ROOT/nav.adoc:12
+#: en/data-publishing/modules/ROOT/nav.adoc:13
 msgid "xref:local-contexts-integration.adoc[LocalContexts Integration]"
 msgstr ""
