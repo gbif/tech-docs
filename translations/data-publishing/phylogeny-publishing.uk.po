@@ -1,0 +1,404 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: gbif-tech-docs\n"
+"POT-Creation-Date: 2026-12-23 12:24+0000\n"
+"PO-Revision-Date: 2026-12-23 12:36\n"
+"Last-Translator: \n"
+"Language-Team: Ukrainian\n"
+"Language: uk_UA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: gbif-tech-docs\n"
+"X-Crowdin-Project-ID: 746653\n"
+"X-Crowdin-Language: uk\n"
+"X-Crowdin-File: /main/translations/data-publishing/phylogeny-publishing.pot\n"
+"X-Crowdin-File-ID: 45231\n"
+
+#. type: Title ===
+#: en/data-publishing/modules/ROOT/pages/multimedia-publishing.adoc:20
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:16
+#, no-wrap
+msgid "File formats"
+msgstr ""
+
+#. type: Title ==
+#: en/data-publishing/modules/ROOT/pages/multimedia-publishing.adoc:109
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:151
+#, no-wrap
+msgid "Choose a license"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/multimedia-publishing.adoc:116
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:156
+msgid "All occurrence records on GBIF have one of the three following licenses:"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/multimedia-publishing.adoc:118
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:158
+msgid "https://creativecommons.org/publicdomain/zero/1.0/[CC0], for data made available for any use without any restrictions"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/multimedia-publishing.adoc:119
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:159
+msgid "https://creativecommons.org/licenses/by/4.0/[CC BY], for data made available for any use with appropriate attribution"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/multimedia-publishing.adoc:120
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:159
+msgid "https://creativecommons.org/licenses/by-nc/4.0/[CC BY-NC], for data made available for any non-commercial use with appropriate attribution"
+msgstr ""
+
+#. type: Title =
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:5
+#, no-wrap
+msgid "Publishing occurrence records associated to phylogenetic trees on GBIF"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:11
+msgid "Publishers can share phylogenetic trees together with the occurrence records that are the evidence for them. Each occurrence is linked to a tip of a tree using the https://rs.gbif.org/sandbox/extension/gbif/1.0/phylogenetic_material_citation_2026-10-07.xml[Phylogenetic Material Citation] extension."
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:13
+msgid "Unlike xref:multimedia-publishing.adoc[images, sounds and videos], phylogenetic trees are not shared as URLs. The tree files are uploaded directly inside the root of the Darwin Core Archive."
+msgstr ""
+
+#. type: Title ==
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:14
+#, no-wrap
+msgid "Supported phylogenetic trees"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:19
+msgid "The following tree formats can be shared:"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:21
+msgid "https://en.wikipedia.org/wiki/Newick_format[Newick]"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:22
+msgid "https://en.wikipedia.org/wiki/Nexus_file[Nexus]"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:23
+msgid "https://en.wikipedia.org/wiki/PhyloXML[phyloXML]"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:25
+msgid "There is no specific size limit for tree files, but big files can take a while to upload and will be slower to visualized on the IPT and GBIF.org."
+msgstr ""
+
+#. type: Block title
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:27
+#, no-wrap
+msgid "Preparing tree files"
+msgstr ""
+
+#. type: delimited block =
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:30
+msgid "When preparing a tree file, publishers should keep the following points in mind:"
+msgstr ""
+
+#. type: delimited block =
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:32
+msgid "Each tip needs a label, and each label should be used only once in the tree. The label can be a scientific name, a specimen code, a sequence accession number or any other identifier."
+msgstr ""
+
+#. type: delimited block =
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:33
+msgid "The tip labels are the values to use in `phylogeneticTreeTipID`. They must be written in the same way in the tree and in the data."
+msgstr ""
+
+#. type: delimited block =
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:34
+msgid "If a file contains several trees, each tree should have its own name."
+msgstr ""
+
+#. type: delimited block =
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:35
+msgid "Choose the final name of the file before preparing the data. If the file is renamed later, the data must be updated too."
+msgstr ""
+
+#. type: Title ==
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:37
+#, no-wrap
+msgid "How to publish phylogenetic trees in a Darwin Core Archive"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:40
+msgid "Publishers need two things:"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:42
+msgid "an xref:dataset-classes.adoc#occurrence[Occurrence] dataset, with the extension Phylogenetic Material Citation that link each occurrence to a tip"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:43
+msgid "one or more tree files"
+msgstr ""
+
+#. type: Title ===
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:44
+#, no-wrap
+msgid "Extension: Phylogenetic Material Citation"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:47
+msgid "The extension links a specimen (material) to a particular tip on a phylogenetic tree as evidence. It has three terms:"
+msgstr ""
+
+#. type: Table
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:66
+#, no-wrap
+msgid "|Term |Required |Description |Example\n\n"
+"|`phylogeneticTreeTipID`\n"
+"|Yes\n"
+"|The identifier of the tip on the phylogenetic tree. May be a global unique identifier or an identifier specific to the data set.\n"
+"|`U_americana_2x_A`\n\n"
+"|`phylogeneticTreeFileName`\n"
+"|Yes\n"
+"|The filename of the phylogenetic tree. It must be equal to the name of the uploaded file, including the file extension.\n"
+"|`treefig_IkfPXGB.tre`\n\n"
+"|`phylogeneticTreeName`\n"
+"|No\n"
+"|The name of the phylogenetic tree within the file, should there be multiple.\n"
+"|`treefig1`\n"
+msgstr ""
+
+#. type: Title ===
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:68
+#, no-wrap
+msgid "Simplest method: one file"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:71
+msgid "If each occurrence is linked to only one tip, the extension terms can be added as columns to the occurrence file. The same file is then used for both the occurrences and the extension."
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:73
+msgid "For example, this Nexus file is called `global_tree.nex`:"
+msgstr ""
+
+#. type: delimited block -
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:80
+#, no-wrap
+msgid "#NEXUS\n"
+"BEGIN TREES;\n"
+"  TREE tree1 = ((Fabales_Fabaceae_Vicia_faba,Fabales_Fabaceae_Pisum_sativum),Fabales_Fabaceae_Paramacrolobium_coeruleum);\n"
+"END;\n"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:83
+msgid "The occurrence file refers to the tip labels and to the name of the tree file:"
+msgstr ""
+
+#. type: delimited block -
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:90
+#, no-wrap
+msgid "occurrenceID,basisOfRecord,scientificName,phylogeneticTreeTipID,phylogeneticTreeFileName\n"
+"example:1,PreservedSpecimen,Vicia faba,Fabales_Fabaceae_Vicia_faba,global_tree.nex\n"
+"example:2,PreservedSpecimen,Pisum sativum,Fabales_Fabaceae_Pisum_sativum,global_tree.nex\n"
+"example:3,MaterialCitation,Paramacrolobium coeruleum,Fabales_Fabaceae_Paramacrolobium_coeruleum,global_tree.nex\n"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:93
+msgid "The example only includes the columns needed to show the link. Publishers should share as much information as possible about each occurrence."
+msgstr ""
+
+#. type: Title ===
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:94
+#, no-wrap
+msgid "Occurrences linked to several tips or trees"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:97
+msgid "If an occurrence is linked to more than one tip or tree, publishers should provide the extension as a separate file, with one row for each link. The `occurrenceID` connects each row to the occurrence file."
+msgstr ""
+
+#. type: delimited block -
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:104
+#, no-wrap
+msgid "occurrenceID,phylogeneticTreeTipID,phylogeneticTreeFileName,phylogeneticTreeName\n"
+"example:1,Fabales_Fabaceae_Vicia_faba,global_tree.nex,tree1\n"
+"example:1,Vicia_faba,fabaceae_trees.nex,tree1\n"
+"example:1,Vicia_faba,fabaceae_trees.nex,tree2\n"
+msgstr ""
+
+#. type: Title ===
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:106
+#, no-wrap
+msgid "Publish with the IPT"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:109
+#, no-wrap
+msgid "*Upload the occurrence file.* In the *Data & mappings* section of the resource, click *Add source* and upload the file as for any other occurrence dataset. If the extension is in a separate file, upload that file too.\n"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:110
+#, no-wrap
+msgid "*Map the occurrences.* Click *Add mapping*, select *Darwin Core Occurrence* and map the columns of the occurrence file.\n"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:111
+#, no-wrap
+msgid "*Map the extension.* Click *Add mapping* again, select *Phylogenetic Material Citation* and choose the source with the tree columns. This can be the same file as in the previous step.\n"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:112
+#, no-wrap
+msgid "Under *Link to the core*, select the column with the `occurrenceID`.\n"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:113
+#, no-wrap
+msgid "Under *Fields*, select the source columns for `phylogeneticTreeTipID` and `phylogeneticTreeFileName`. Map `phylogeneticTreeName` too if the tree file contains several trees. If the name of the colums are the same as the extension, this step will be done automatically.\n"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:114
+#, no-wrap
+msgid "*Upload the tree.* Go back to the Overview, and in the *Phylogenetic Trees* section, click *Add* and upload the tree file. Repeat this step for each file.\n"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:115
+#, no-wrap
+msgid "*Publish the resource.* The trees are included in the archive the next time the resource is published.\n"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:117
+msgid "If the extension is not available in the list, contact your IPT administrator to have it installed. For more information on sources and mappings, see the https://ipt.gbif.org/manual/en/ipt/latest/[IPT manual]."
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:119
+msgid "Publishers who create Darwin Core Archives without the IPT should place the tree files at the root of the archive and map the extension in the `meta.xml` file."
+msgstr ""
+
+#. type: Title ==
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:120
+#, no-wrap
+msgid "Visualize trees in the IPT"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:123
+msgid "Trees can be viewed directly in the IPT, without any other software. The viewer uses https://github.com/cmzmasek/archaeopteryx-js[archaeopteryx-js], an open source tool for displaying phylogenetic trees in the browser."
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:125
+msgid "To open a tree, go to the *Phylogenetic Trees* section of the resource and click the eye icon next to the file name."
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:127
+msgid "With the control panel, users can:"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:129
+msgid "change the layout of the tree and the way its branches are drawn"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:130
+msgid "choose which data are displayed, and adjust sizes"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:131
+msgid "search the tree"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:132
+msgid "download the tree or an image of it, or copy it as Newick or PNG"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:134
+msgid "The top of the page shows the name of the tree file and a button to download the original file. It also indicates when no specimens in the published data cite the tree."
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:136
+msgid "This option only allows you to explore the tree you uploaded, it will not make changes or edits to the tree."
+msgstr ""
+
+#. type: Title ==
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:137
+#, no-wrap
+msgid "Trees on GBIF.org"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:140
+msgid "After publication, the trees are also displayed on GBIF.org, in the *Phylogenies* tab of the dataset page. They can look different from the trees in the IPT viewer."
+msgstr ""
+
+#. type: Title ==
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:141
+#, no-wrap
+msgid "Check the links between occurrences and trees"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:144
+msgid "If the viewer shows the message _\"No specimens in the published data cite this tree\"_, check that:"
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:146
+msgid "the values in `phylogeneticTreeFileName` are equal to the name of the uploaded file. For example, `global_tree.nex` does not match `global_tree_v2.nex` or `global_tree`."
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:147
+msgid "the *Phylogenetic Material Citation* extension is mapped, and not only the occurrence core."
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:148
+msgid "the resource has been published since the last change to the data, the mappings or the trees."
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:150
+msgid "If the tree is cited but some occurrences are not linked to a tip, compare the values in `phylogeneticTreeTipID` with the tip labels in the tree file. Look for small differences, such as spaces instead of underscores, additional quotation marks or missing prefixes."
+msgstr ""
+
+#. type: Plain text
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:154
+msgid "The tree files are distributed in the same DwC-A as the occurrences. Before publishing a tree, make sure that it can be shared under the license of the dataset, particularly if it comes from a publication or another source."
+msgstr ""
+
