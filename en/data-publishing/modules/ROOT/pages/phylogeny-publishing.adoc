@@ -1,0 +1,159 @@
+ifeval::["{env}" == "prod"]
+:page-unpublish:
+endif::[]
+
+= Publishing occurrence records associated to phylogenetic trees on GBIF
+
+include::ROOT::partial$under-construction.adoc[]
+
+
+Publishers can share phylogenetic trees together with the occurrence records that are the evidence for them. Each occurrence is linked to a tip of a tree using the https://rs.gbif.org/sandbox/extension/gbif/1.0/phylogenetic_material_citation_2026-10-07.xml[Phylogenetic Material Citation] extension.
+
+IMPORTANT: Unlike xref:multimedia-publishing.adoc[images, sounds and videos], phylogenetic trees are not shared as URLs. The tree files are uploaded directly inside the root of the Darwin Core Archive.
+
+== Supported phylogenetic trees
+
+=== File formats
+
+The following tree formats can be shared:
+
+* https://en.wikipedia.org/wiki/Newick_format[Newick]
+* https://en.wikipedia.org/wiki/Nexus_file[Nexus]
+* https://en.wikipedia.org/wiki/PhyloXML[phyloXML]
+
+There is no specific size limit for tree files, but big files can take a while to upload and will be slower to visualized on the IPT and GBIF.org.
+
+[TIP]
+.Preparing tree files
+====
+When preparing a tree file, publishers should keep the following points in mind:
+
+. Each tip needs a label, and each label should be used only once in the tree. The label can be a scientific name, a specimen code, a sequence accession number or any other identifier.
+. The tip labels are the values to use in `phylogeneticTreeTipID`. They must be written in the same way in the tree and in the data.
+. If a file contains several trees, each tree should have its own name.
+. Choose the final name of the file before preparing the data. If the file is renamed later, the data must be updated too.
+====
+
+== How to publish phylogenetic trees in a Darwin Core Archive
+
+Publishers need two things:
+
+. an xref:dataset-classes.adoc#occurrence[Occurrence] dataset, with the extension Phylogenetic Material Citation that link each occurrence to a tip
+. one or more tree files
+
+=== Extension: Phylogenetic Material Citation
+
+The extension links a specimen (material) to a particular tip on a phylogenetic tree as evidence. It has three terms:
+
+[cols="2,1,3,3",options="header"]
+|===
+|Term |Required |Description |Example
+
+|`phylogeneticTreeTipID`
+|Yes
+|The identifier of the tip on the phylogenetic tree. May be a global unique identifier or an identifier specific to the data set.
+|`U_americana_2x_A`
+
+|`phylogeneticTreeFileName`
+|Yes
+|The filename of the phylogenetic tree. It must be equal to the name of the uploaded file, including the file extension.
+|`treefig_IkfPXGB.tre`
+
+|`phylogeneticTreeName`
+|No
+|The name of the phylogenetic tree within the file, should there be multiple.
+|`treefig1`
+|===
+
+=== Simplest method: one file
+
+If each occurrence is linked to only one tip, the extension terms can be added as columns to the occurrence file. The same file is then used for both the occurrences and the extension.
+
+For example, this Nexus file is called `global_tree.nex`:
+
+[source]
+----
+#NEXUS
+BEGIN TREES;
+  TREE tree1 = ((Fabales_Fabaceae_Vicia_faba,Fabales_Fabaceae_Pisum_sativum),Fabales_Fabaceae_Paramacrolobium_coeruleum);
+END;
+----
+
+The occurrence file refers to the tip labels and to the name of the tree file:
+
+[source,csv]
+----
+occurrenceID,basisOfRecord,scientificName,phylogeneticTreeTipID,phylogeneticTreeFileName
+example:1,PreservedSpecimen,Vicia faba,Fabales_Fabaceae_Vicia_faba,global_tree.nex
+example:2,PreservedSpecimen,Pisum sativum,Fabales_Fabaceae_Pisum_sativum,global_tree.nex
+example:3,MaterialCitation,Paramacrolobium coeruleum,Fabales_Fabaceae_Paramacrolobium_coeruleum,global_tree.nex
+----
+
+NOTE: The example only includes the columns needed to show the link. Publishers should share as much information as possible about each occurrence.
+
+=== Occurrences linked to several tips or trees
+
+If an occurrence is linked to more than one tip or tree, publishers should provide the extension as a separate file, with one row for each link. The `occurrenceID` connects each row to the occurrence file.
+
+[source,csv]
+----
+occurrenceID,phylogeneticTreeTipID,phylogeneticTreeFileName,phylogeneticTreeName
+example:1,Fabales_Fabaceae_Vicia_faba,global_tree.nex,tree1
+example:1,Vicia_faba,fabaceae_trees.nex,tree1
+example:1,Vicia_faba,fabaceae_trees.nex,tree2
+----
+
+=== Publish with the IPT
+
+. *Upload the occurrence file.* In the *Data & mappings* section of the resource, click *Add source* and upload the file as for any other occurrence dataset. If the extension is in a separate file, upload that file too.
+. *Map the occurrences.* Click *Add mapping*, select *Darwin Core Occurrence* and map the columns of the occurrence file.
+. *Map the extension.* Click *Add mapping* again, select *Phylogenetic Material Citation* and choose the source with the tree columns. This can be the same file as in the previous step.
+.. Under *Link to the core*, select the column with the `occurrenceID`.
+.. Under *Fields*, select the source columns for `phylogeneticTreeTipID` and `phylogeneticTreeFileName`. Map `phylogeneticTreeName` too if the tree file contains several trees. If the name of the colums are the same as the extension, this step will be done automatically.
+. *Upload the tree.* Go back to the Overview, and in the *Phylogenetic Trees* section, click *Add* and upload the tree file. Repeat this step for each file.
+. *Publish the resource.* The trees are included in the archive the next time the resource is published.
+
+If the extension is not available in the list, contact your IPT administrator to have it installed. For more information on sources and mappings, see the https://ipt.gbif.org/manual/en/ipt/latest/[IPT manual].
+
+NOTE: Publishers who create Darwin Core Archives without the IPT should place the tree files at the root of the archive and map the extension in the `meta.xml` file.
+
+== Visualize trees in the IPT
+
+Trees can be viewed directly in the IPT, without any other software. The viewer uses https://github.com/cmzmasek/archaeopteryx-js[archaeopteryx-js], an open source tool for displaying phylogenetic trees in the browser.
+
+To open a tree, go to the *Phylogenetic Trees* section of the resource and click the eye icon next to the file name.
+
+With the control panel, users can:
+
+* change the layout of the tree and the way its branches are drawn
+* choose which data are displayed, and adjust sizes
+* search the tree
+* download the tree or an image of it, or copy it as Newick or PNG
+
+The top of the page shows the name of the tree file and a button to download the original file. It also indicates when no specimens in the published data cite the tree. 
+
+WARNING: This option only allows you to explore the tree you uploaded, it will not make changes or edits to the tree.
+
+== Trees on GBIF.org
+
+After publication, the trees are also displayed on GBIF.org, in the *Phylogenies* tab of the dataset page. They can look different from the trees in the IPT viewer.
+
+== Check the links between occurrences and trees
+
+If the viewer shows the message _"No specimens in the published data cite this tree"_, check that:
+
+. the values in `phylogeneticTreeFileName` are equal to the name of the uploaded file. For example, `global_tree.nex` does not match `global_tree_v2.nex` or `global_tree`.
+. the *Phylogenetic Material Citation* extension is mapped, and not only the occurrence core.
+. the resource has been published since the last change to the data, the mappings or the trees.
+
+If the tree is cited but some occurrences are not linked to a tip, compare the values in `phylogeneticTreeTipID` with the tip labels in the tree file. Look for small differences, such as spaces instead of underscores, additional quotation marks or missing prefixes.
+
+== Choose a license
+
+The tree files are distributed in the same DwC-A as the occurrences. Before publishing a tree, make sure that it can be shared under the license of the dataset, particularly if it comes from a publication or another source.
+
+All occurrence records on GBIF have one of the three following licenses:
+
+* https://creativecommons.org/publicdomain/zero/1.0/[CC0], for data made available for any use without any restrictions
+* https://creativecommons.org/licenses/by/4.0/[CC BY], for data made available for any use with appropriate attribution
+* https://creativecommons.org/licenses/by-nc/4.0/[CC BY-NC], for data made available for any non-commercial use with appropriate attribution
