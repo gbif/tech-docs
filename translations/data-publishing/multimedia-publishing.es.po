@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: gbif-tech-docs\n"
-"POT-Creation-Date: 2026-09-16 10:13+0000\n"
-"PO-Revision-Date: 2026-09-16 10:16\n"
+"POT-Creation-Date: 2026-12-23 12:24+0000\n"
+"PO-Revision-Date: 2026-12-23 12:35\n"
 "Last-Translator: \n"
 "Language-Team: Spanish\n"
 "Language: es_ES\n"
@@ -81,6 +81,7 @@ msgstr ""
 
 #. type: Title ===
 #: en/data-publishing/modules/ROOT/pages/multimedia-publishing.adoc:20
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:16
 #, no-wrap
 msgid "File formats"
 msgstr ""
@@ -335,6 +336,7 @@ msgstr ""
 
 #. type: Title ==
 #: en/data-publishing/modules/ROOT/pages/multimedia-publishing.adoc:109
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:151
 #, no-wrap
 msgid "Choose a license"
 msgstr ""
@@ -351,21 +353,25 @@ msgstr ""
 
 #. type: Plain text
 #: en/data-publishing/modules/ROOT/pages/multimedia-publishing.adoc:116
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:156
 msgid "All occurrence records on GBIF have one of the three following licenses:"
 msgstr ""
 
 #. type: Plain text
 #: en/data-publishing/modules/ROOT/pages/multimedia-publishing.adoc:118
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:158
 msgid "https://creativecommons.org/publicdomain/zero/1.0/[CC0], for data made available for any use without any restrictions"
 msgstr ""
 
 #. type: Plain text
 #: en/data-publishing/modules/ROOT/pages/multimedia-publishing.adoc:119
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:159
 msgid "https://creativecommons.org/licenses/by/4.0/[CC BY], for data made available for any use with appropriate attribution"
 msgstr ""
 
 #. type: Plain text
 #: en/data-publishing/modules/ROOT/pages/multimedia-publishing.adoc:120
+#: en/data-publishing/modules/ROOT/pages/phylogeny-publishing.adoc:159
 msgid "https://creativecommons.org/licenses/by-nc/4.0/[CC BY-NC], for data made available for any non-commercial use with appropriate attribution"
 msgstr ""
 
